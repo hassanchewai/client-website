@@ -2,6 +2,7 @@ body {
   /* Resets the default margin and padding for the body element and fixes the nav gap*/
   margin: 0 !important;
   padding: 0 !important;
+  background-color: #faf9f6;
 }
 
 .mynav {
