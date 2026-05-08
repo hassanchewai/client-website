@@ -12,6 +12,8 @@ body {
   color: white;
 }
 
-.mynavbar-brand {
-  width: 50px;
+.navbar-brand {
+  color: white;
+  font-family: "Fasthand";
+  font-size: 3em;
 }
