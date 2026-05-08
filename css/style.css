@@ -1,0 +1,17 @@
+body {
+  /* Resets the default margin and padding for the body element and fixes the nav gap*/
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.mynav {
+  background-color: #be3b00;
+}
+
+.nav-item .nav-link {
+  color: white;
+}
+
+.mynavbar-brand {
+  width: 50px;
+}
