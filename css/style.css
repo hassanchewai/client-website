@@ -9,11 +9,18 @@
 }
 
 body {
-  /* Resets the default margin and padding for the body element and fixes the nav gap*/
   font-family: "BodyFont";
-  margin: 0 !important;
-  padding: 0 !important;
+  margin: 0;
+  padding: 0;
   background-color: #faf9f6;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 .mynav {
