@@ -1,5 +1,16 @@
+@font-face {
+    font-family: "Luciano";
+    src: url("../assets/fonts/Luciano/Luciano.ttf");
+}
+
+@font-face {
+    font-family: "BodyFont";
+    src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf");
+}
+
 body {
   /* Resets the default margin and padding for the body element and fixes the nav gap*/
+  font-family: "BodyFont";
   margin: 0 !important;
   padding: 0 !important;
   background-color: #faf9f6;
@@ -15,7 +26,7 @@ body {
 
 .navbar-brand {
   color: white;
-  font-family: "Fasthand";
+  font-family: "Luciano";
   font-size: 3em;
 }
 
