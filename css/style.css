@@ -18,3 +18,16 @@ body {
   font-family: "Fasthand";
   font-size: 3em;
 }
+
+.myfooter {
+  background-color: #445766;
+  color: white;
+}
+
+.myfooter .nav-item .nav-link {
+  color: white !important;
+}
+
+.myfooter .text-body-secondary {
+  color: white !important;
+}
