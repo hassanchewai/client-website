@@ -22,6 +22,7 @@ body {
 
 .nav-item .nav-link {
   color: white;
+  font-size: 1.5em;
 }
 
 .navbar-brand {
@@ -40,5 +41,10 @@ body {
 }
 
 .myfooter .text-body-secondary {
-  color: white !important;
+  color: white 
+}
+
+.footer-logo {
+  max-width: 250px;
+  height: auto;
 }
