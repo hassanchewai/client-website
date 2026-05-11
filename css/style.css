@@ -1,0 +1,54 @@
+@font-face {
+  font-family: "Luciano";
+  src: url("../assets/fonts/Luciano/Luciano.ttf");
+}
+@font-face {
+  font-family: "BodyFont";
+  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf");
+}
+body {
+  font-family: "BodyFont";
+  margin: 0;
+  padding: 0;
+  background-color: #faf9f6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.mynav {
+  background-color: #be3b00;
+}
+
+.nav-item .nav-link {
+  color: white;
+  font-size: 1.5em;
+}
+
+.navbar-brand {
+  color: white;
+  font-family: "Luciano";
+  font-size: 6em;
+}
+
+.myfooter {
+  background-color: #445766;
+  color: white;
+}
+
+.myfooter .nav-item .nav-link {
+  color: white !important;
+}
+
+.myfooter .text-body-secondary {
+  color: white;
+}
+
+.footer-logo {
+  max-width: 250px;
+  height: auto;
+}/*# sourceMappingURL=style.css.map */
