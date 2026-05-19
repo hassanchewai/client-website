@@ -42,9 +42,10 @@ main {
   font-family: $font-heading;
   font-size: 6em;
   text-decoration: none;
+  transition: all 0.3s ease;
 
   &:hover {
-    color: white; // or $color-secondary if you want a subtle effect
+    transform: scale(1.03);
   }
 }
 

@@ -35,9 +35,10 @@ main {
   font-family: "Luciano";
   font-size: 6em;
   text-decoration: none;
+  transition: all 0.3s ease;
 }
 .site-logo:hover {
-  color: white;
+  transform: scale(1.03);
 }
 
 .myfooter {
