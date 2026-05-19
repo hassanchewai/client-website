@@ -64,15 +64,14 @@ main {
 
 // Gallery component
 .gallery-card {
-  border: none;
+  border-radius: $radius-md;
   overflow: hidden;
 
   img {
     width: 100%;
     display: block;
-    border-radius: $radius-md;
     box-shadow: $shadow-md;
-    filter: grayscale($desat-medium);
+    filter: grayscale($desat-light);
     transition: all 0.3s ease;
 
     &:hover {
