@@ -37,10 +37,15 @@ main {
   font-size: 1.5em;
 }
 
-.navbar-brand {
+.site-logo {
   color: white;
   font-family: $font-heading;
   font-size: 6em;
+  text-decoration: none;
+
+  &:hover {
+    color: white; // or $color-secondary if you want a subtle effect
+  }
 }
 
 // Footer

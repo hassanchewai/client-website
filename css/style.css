@@ -30,10 +30,14 @@ main {
   font-size: 1.5em;
 }
 
-.navbar-brand {
+.site-logo {
   color: white;
   font-family: "Luciano";
   font-size: 6em;
+  text-decoration: none;
+}
+.site-logo:hover {
+  color: white;
 }
 
 .myfooter {
