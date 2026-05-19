@@ -1,18 +1,22 @@
+@import 'variables';
+
+// Fonts
 @font-face {
-  font-family: "Luciano";
+  font-family: $font-heading;
   src: url("../assets/fonts/Luciano/Luciano.ttf");
 }
 
 @font-face {
-  font-family: "BodyFont";
+  font-family: $font-body;
   src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf");
 }
 
+// Global layout
 body {
-  font-family: "BodyFont";
+  font-family: $font-body;
   margin: 0;
   padding: 0;
-  background-color: #faf9f6;
+  background-color: $color-background;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -22,8 +26,9 @@ main {
   flex: 1;
 }
 
+// Navigation
 .mynav {
-  background-color: #be3b00;
+  background-color: $color-primary;
   margin: 0;
 }
 
@@ -34,12 +39,13 @@ main {
 
 .navbar-brand {
   color: white;
-  font-family: "Luciano";
+  font-family: $font-heading;
   font-size: 6em;
 }
 
+// Footer
 .myfooter {
-  background-color: #445766;
+  background-color: $color-secondary;
   color: white;
 }
 
@@ -54,4 +60,25 @@ main {
 .footer-logo {
   max-width: 250px;
   height: auto;
+}
+
+// Gallery component
+.gallery-card {
+  border: none;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    display: block;
+    border-radius: $radius-md;
+    box-shadow: $shadow-md;
+    filter: grayscale($desat-medium);
+    transition: all 0.3s ease;
+
+    &:hover {
+      filter: grayscale(0%);
+      transform: scale(1.03);
+      box-shadow: $shadow-lg;
+    }
+  }
 }
