@@ -1,4 +1,4 @@
-@import 'variables';
+@import "variables";
 
 // Fonts
 @font-face {
@@ -20,6 +20,10 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  // Adding background image to body test
+  background-image: url("../images/Topographic 2.png");
+  background-size: cover;
+  background-position: center;
 }
 
 main {
