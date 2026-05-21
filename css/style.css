@@ -1,27 +1,3 @@
-h1 {
-  font-weight: bold;
-}
-
-h2 {
-  font-weight: bold;
-}
-
-h3 {
-  font-weight: bold;
-}
-
-h4 {
-  font-weight: bold;
-}
-
-h5 {
-  font-weight: bold;
-}
-
-h6 {
-  font-weight: bold;
-}
-
 @font-face {
   font-family: "Luciano";
   src: url("../assets/fonts/Luciano/Luciano.ttf");
@@ -116,4 +92,13 @@ main {
 
 a {
   color: #333;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold;
 }/*# sourceMappingURL=style.css.map */
