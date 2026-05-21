@@ -20,6 +20,24 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("../images/bg.svg");
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  opacity: 0.05; /* fade strength */
+  filter: brightness(1.6) saturate(0.3); /* lighten + soften */
+
+  pointer-events: none;
+  z-index: -1;
 }
 
 main {
@@ -40,7 +58,7 @@ main {
 .site-logo {
   color: white;
   font-family: $font-heading;
-  font-size: 6em;
+  font-size: 4em;
   text-decoration: none;
   transition: all 0.3s ease;
 
