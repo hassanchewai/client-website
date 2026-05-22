@@ -39,6 +39,8 @@ main {
 .mynav {
   background-color: #be3b00;
   margin: 0;
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
 }
 
 .nav-item .nav-link {
@@ -52,6 +54,8 @@ main {
   font-size: 4em;
   text-decoration: none;
   transition: all 0.3s ease;
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
 }
 .site-logo:hover {
   transform: scale(1.03);
