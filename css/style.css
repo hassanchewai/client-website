@@ -105,4 +105,9 @@ h4,
 h5,
 h6 {
   font-weight: bold;
+}
+
+.album-cover {
+  width: 300px;
+  height: 300px;
 }/*# sourceMappingURL=style.css.map */
