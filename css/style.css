@@ -146,4 +146,12 @@ a:hover::before {
 a:hover::after {
   width: 100%;
   transition: width 0.25s ease-in-out 0.25s;
+}
+
+h1 {
+  font-size: 5rem;
+}
+
+h2 {
+  font-size: 2rem;
 }/*# sourceMappingURL=style.css.map */
