@@ -42,6 +42,36 @@ main {
   padding-bottom: 0 !important;
   margin-bottom: 0 !important;
 }
+.mynav a {
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+.mynav a::before,
+.mynav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #a6a6a6;
+  transition: all 0.5s;
+}
+.mynav a::before {
+  top: 0;
+  left: 0;
+}
+.mynav a::after {
+  bottom: 0;
+  right: 0;
+}
+.mynav a:hover::before {
+  width: 100%;
+  transition: width 0.25s ease-in-out;
+}
+.mynav a:hover::after {
+  width: 100%;
+  transition: width 0.25s ease-in-out 0.25s;
+}
 
 .nav-item .nav-link {
   color: white;
@@ -112,46 +142,22 @@ h6 {
   height: 300px;
 }
 
-a {
-  text-decoration: none;
-  position: relative;
-  overflow: hidden;
-}
-
-a::before,
-a::after {
-  content: "";
-  position: absolute;
-  width: 0;
-  height: 2px;
-  background: #a6a6a6;
-  transition: all 0.5s;
-}
-
-a::before {
-  top: 0;
-  left: 0;
-}
-
-a::after {
-  bottom: 0;
-  right: 0;
-}
-
-a:hover::before {
-  width: 100%;
-  transition: width 0.25s ease-in-out;
-}
-
-a:hover::after {
-  width: 100%;
-  transition: width 0.25s ease-in-out 0.25s;
-}
-
 h1 {
   font-size: 5rem;
 }
 
 h2 {
   font-size: 2rem;
+}
+
+.custom-btn1 {
+  background-color: #be3b00;
+  color: white;
+  border-color: #be3b00;
+  transition: all 0.3s ease;
+}
+.custom-btn1:hover {
+  background-color: rgb(139, 43.1631578947, 0);
+  border-color: rgb(139, 43.1631578947, 0);
+  color: white;
 }/*# sourceMappingURL=style.css.map */
