@@ -4,7 +4,7 @@
 }
 @font-face {
   font-family: "BodyFont";
-  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf");
+  src: url("../assets/fonts/ZillaSlab/ZillaSlab-Regular.ttf");
 }
 body {
   font-family: "BodyFont";
@@ -147,7 +147,15 @@ h1 {
 }
 
 h2 {
+  font-size: 3rem;
+}
+
+h3 {
   font-size: 2rem;
+}
+
+p {
+  font-size: 16px;
 }
 
 .custom-btn1 {
@@ -182,4 +190,8 @@ h2 {
 
 .home-p {
   color: white;
+}
+
+.card {
+  width: 18rem;
 }/*# sourceMappingURL=style.css.map */

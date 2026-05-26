@@ -7,9 +7,11 @@
 
 @font-face {
   font-family: $font-body;
-  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf");
+  src: url("../assets/fonts/ZillaSlab/ZillaSlab-Regular.ttf");
 }
-//  src: url("../assets/fonts/ZillaSlab/ZillaSlab-Regular.ttf");
+
+// src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf");
+//I commented out bree seriff because i wanted to experiment with zillaslab again but feel free to switch back
 
 // Global layout
 body {
@@ -169,9 +171,16 @@ h1 {
   font-size: 5rem;
 }
 h2 {
+  font-size: 3rem;
+}
+
+h3 {
   font-size: 2rem;
 }
 
+p {
+  font-size: 16px;
+}
 .custom-btn1 {
   background-color: $custom-btn-1;
   color: white;
@@ -204,4 +213,8 @@ h2 {
 
 .home-p {
   color: white;
+}
+
+.card {
+  width: 18rem;
 }
