@@ -127,6 +127,12 @@ main {
   height: auto;
 }
 
+.logo-img {
+  max-width: 180px;   // or 200px if you want them bigger
+  height: auto;       // prevents squishing
+  object-fit: contain;
+}
+
 // Gallery component
 .gallery-card {
   border-radius: $radius-md;
