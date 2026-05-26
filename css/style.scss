@@ -1,13 +1,18 @@
 @import "variables";
 // Fonts
 @font-face {
-  font-family: $font-heading;
-  src: url("../assets/fonts/Luciano/Luciano.ttf");
+  font-family: "Luciano";
+  src: url("../assets/fonts/Luciano/Luciano.ttf") format("truetype");
 }
 
 @font-face {
-  font-family: $font-body;
-  src: url("../assets/fonts/ZillaSlab/ZillaSlab-Regular.ttf");
+  font-family: "BreeSerif";
+  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "ZillaSlab";
+  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf") format("truetype");
 }
 
 // src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf");
@@ -15,7 +20,7 @@
 
 // Global layout
 body {
-  font-family: $font-body;
+  font-family: $body-font;
   margin: 0;
   padding: 0;
   background-color: $color-background;

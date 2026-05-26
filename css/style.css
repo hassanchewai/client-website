@@ -1,13 +1,17 @@
 @font-face {
   font-family: "Luciano";
-  src: url("../assets/fonts/Luciano/Luciano.ttf");
+  src: url("../assets/fonts/Luciano/Luciano.ttf") format("truetype");
 }
 @font-face {
-  font-family: "BodyFont";
-  src: url("../assets/fonts/ZillaSlab/ZillaSlab-Regular.ttf");
+  font-family: "BreeSerif";
+  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "ZillaSlab";
+  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf") format("truetype");
 }
 body {
-  font-family: "BodyFont";
+  font-family: "ZillaSlab", serif;
   margin: 0;
   padding: 0;
   background-color: #faf9f6;
