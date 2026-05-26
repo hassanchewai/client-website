@@ -229,4 +229,9 @@ p {
 
 .card {
   width: 18rem;
+}
+
+iframe {
+  width: 520px;
+  height: 500px;
 }/*# sourceMappingURL=style.css.map */
