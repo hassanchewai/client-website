@@ -7,14 +7,12 @@
 
 @font-face {
   font-family: "BreeSerif";
-  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf")
-    format("truetype");
+  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf") format("truetype");
 }
 
 @font-face {
   font-family: "ZillaSlab";
-  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf")
-    format("truetype");
+  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf") format("truetype");
 }
 
 // src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf");
@@ -137,8 +135,8 @@ main {
 }
 
 .logo-img {
-  max-width: 180px; // or 200px if you want them bigger
-  height: auto; // prevents squishing
+  max-width: 180px;   // or 200px if you want them bigger
+  height: auto;       // prevents squishing
   object-fit: contain;
 }
 
@@ -199,9 +197,6 @@ p {
   color: white;
   border-color: $custom-btn-1;
   transition: all 0.3s ease;
-  width: 150px;
-  height: 50px;
-  border-radius: $radius-sm;
 
   &:hover {
     background-color: darken($custom-btn-1, 10%);
@@ -210,33 +205,13 @@ p {
   }
 }
 
-.custom-btn2 {
-  background-color: $custom-btn-2;
-  color: white;
-  border-color: $custom-btn-2;
-  transition: all 0.3s ease;
-  width: 150px;
-  height: 50px;
-  border-radius: $radius-sm;
-
-  &:hover {
-    background-color: darken($custom-btn-2, 10%);
-    border-color: darken($custom-btn-2, 10%);
-    color: white;
-  }
-}
-
 .bgimage {
   width: 100%;
   height: 500px;
-  background: url("../images/luciano-mesiti-fp_03.jpg");
+  background: url("../images/mandolin-hero.png");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 2rem;
 }
 .bgimage h5 {
   color: white;
@@ -245,8 +220,6 @@ p {
 
 .home-h1 {
   color: white;
-  text-shadow: 1px 2px 1px $color-primary;
-  font-size: 3.5rem;
 }
 
 .home-p {
@@ -255,9 +228,4 @@ p {
 
 .card {
   width: 18rem;
-}
-
-iframe {
-  width: 520px;
-  height: 500px;
 }
