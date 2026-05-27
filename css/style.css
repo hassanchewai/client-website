@@ -189,7 +189,7 @@ p {
 }
 
 .card {
-  width: 18rem;
+  height: 100%;
 }
 
 .bandcamp-button {
@@ -204,17 +204,14 @@ iframe {
   height: 500px;
 }
 
-button {
-  width: 150px;
-  border-radius: 6px;
-  height: 50px;
-}
-
 .custom-btn1 {
   background-color: #be3b00;
   color: white;
   border-color: #be3b00;
   transition: all 0.3s ease;
+  width: 150px;
+  border-radius: 6px;
+  height: 50px;
 }
 .custom-btn1:hover {
   background-color: rgb(139, 43.1631578947, 0);
@@ -227,6 +224,9 @@ button {
   color: white;
   border-color: #445766;
   transition: all 0.3s ease;
+  width: 150px;
+  border-radius: 6px;
+  height: 50px;
 }
 .custom-btn2:hover {
   background-color: rgb(47.6, 60.9, 71.4);
