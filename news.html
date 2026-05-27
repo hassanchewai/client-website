@@ -8,51 +8,53 @@
     <link rel="stylesheet" href="css/carousel.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <header>
-      <nav class="navbar navbar-expand-lg mynav px-5">
-        <a class="site-logo" href="index.html">Luciano Mesiti</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-toggle="collapse"
-          data-target="#navbarCollapse"
-          aria-controls="navbarCollapse"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-          <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-lg-3">
-            <li class="nav-item">
-              <a class="nav-link" href="music.html">Music</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="videos.html">Videos</a>
-            </li>
-            <!-- <li class="nav-item">
-              <a class="nav-link" href="events.html">Events</a>
-            </li> -->
-            <li class="nav-item">
-              <a class="nav-link" href="gallery.html">Gallery</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="about.html">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="news.html">News</a>
-            </li>
+      <nav class="navbar navbar-expand-lg mynav container-fluid">
+        <div class="container">
+          <a class="site-logo" href="index.html">Luciano Mesiti</a>
 
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact</a>
-            </li>
-          </ul>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse"
+            aria-controls="navbarCollapse"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+              <li class="nav-item">
+                <a class="nav-link" href="music.html">Music</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="videos.html">Videos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="gallery.html">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="news.html">News</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
         </div>
       </nav>
     </header>
     <main>
-      <h1>The Latest on Luciano Mesiti</h1>
+      <h1 class="py-5">The Latest on Luciano Mesiti</h1>
+      <!--Made this more spaced out with py-5-->
       <div class="container py-5">
         <div class="row">
           <div class="col-12 col-md-8">
@@ -134,8 +136,8 @@
       </div>
     </main>
     <!-- Footer Section -->
-    <footer class="py-4 myfooter">
-      <div class="container-fluid px-4">
+    <footer class="py-4 myfooter container-fluid">
+      <div class="container">
         <div class="row">
           <!-- Logo -->
           <div
@@ -148,10 +150,9 @@
             />
           </div>
 
-          <!-- Discover -->
+          <!-- Discover (matches header order exactly) -->
           <div class="col-6 col-md-3 mb-3">
             <h5>Discover</h5>
-
             <ul class="nav flex-column">
               <li class="nav-item">
                 <a href="music.html" class="nav-link p-0">Music</a>
@@ -159,24 +160,24 @@
               <li class="nav-item">
                 <a href="videos.html" class="nav-link p-0">Videos</a>
               </li>
-              <!-- <li class="nav-item"><a href="events.html" class="nav-link p-0">Events</a></li> -->
               <li class="nav-item">
                 <a href="gallery.html" class="nav-link p-0">Gallery</a>
               </li>
               <li class="nav-item">
                 <a href="about.html" class="nav-link p-0">About</a>
               </li>
-              <!-- <li class="nav-item"><a href="blog.html" class="nav-link p-0">Blog</a></li> -->
+              <li class="nav-item">
+                <a href="news.html" class="nav-link p-0">News</a>
+              </li>
               <li class="nav-item">
                 <a href="contact.html" class="nav-link p-0">Contact</a>
               </li>
             </ul>
           </div>
 
-          <!-- Social -->
+          <!-- Social & Streaming -->
           <div class="col-6 col-md-3 mb-3">
             <h5>Social & Streaming</h5>
-
             <ul class="nav flex-column">
               <li class="nav-item">
                 <a
@@ -217,7 +218,7 @@
                 <a
                   href="https://www.youtube.com/@lucianomesiti4405"
                   class="nav-link p-0"
-                  >Youtube</a
+                  >YouTube</a
                 >
               </li>
             </ul>
@@ -226,7 +227,6 @@
           <!-- Professional -->
           <div class="col-6 col-md-3 mb-3">
             <h5>Professional</h5>
-
             <ul class="nav flex-column">
               <li class="nav-item">
                 <a href="#" class="nav-link p-0">Press Kit</a>
@@ -251,24 +251,6 @@
           <p class="mb-2 mb-sm-0">
             © 2026 Luciano Mesiti. All rights reserved.
           </p>
-
-          <ul class="list-unstyled d-flex mb-0">
-            <li class="ms-3">
-              <a class="link-body-emphasis" href="#" aria-label="Instagram">
-                <svg class="bi" width="24" height="24">
-                  <use xlink:href="#instagram"></use>
-                </svg>
-              </a>
-            </li>
-
-            <li class="ms-3">
-              <a class="link-body-emphasis" href="#" aria-label="Facebook">
-                <svg class="bi" width="24" height="24" aria-hidden="true">
-                  <use xlink:href="#facebook"></use>
-                </svg>
-              </a>
-            </li>
-          </ul>
         </div>
       </div>
     </footer>
