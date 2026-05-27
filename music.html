@@ -8,55 +8,60 @@
     <link rel="stylesheet" href="css/carousel.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <header>
-      <nav class="navbar navbar-expand-lg mynav px-5">
-        <a class="site-logo" href="index.html">Luciano Mesiti</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-toggle="collapse"
-          data-target="#navbarCollapse"
-          aria-controls="navbarCollapse"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-          <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-lg-3">
-            <li class="nav-item">
-              <a class="nav-link" href="music.html">Music</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="videos.html">Videos</a>
-            </li>
-            <!-- <li class="nav-item">
-              <a class="nav-link" href="events.html">Events</a>
-            </li> -->
-            <li class="nav-item">
-              <a class="nav-link" href="gallery.html">Gallery</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="about.html">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="news.html">News</a>
-            </li>
+      <nav class="navbar navbar-expand-lg mynav container-fluid">
+        <div class="container">
+          <a class="site-logo" href="index.html">Luciano Mesiti</a>
 
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact</a>
-            </li>
-          </ul>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse"
+            aria-controls="navbarCollapse"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+              <li class="nav-item">
+                <a class="nav-link" href="music.html">Music</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="videos.html">Videos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="gallery.html">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="news.html">News</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
         </div>
       </nav>
     </header>
     <main>
       <h1 class="text-center">Music</h1>
+
       <div class="container py-5">
-        <div class="row d-flex justify-content-center">
-          <div class="col-8 py-5 align-items-center">
-            <h2 class="text-center">Luciano's Music and Services</h2>
+        <!-- Text + ReverbNation -->
+        <div class="row justify-content-center align-items-start">
+          <!-- Left Column: Text + Logos -->
+          <div class="col-md-8 py-4">
+            <h2 class="text-center mb-4">Luciano's Music and Services</h2>
+
             <p class="text-center">
               You can listen to my music on various platforms. Check out the
               links below to find me on your favorite streaming services and
@@ -69,67 +74,80 @@
               private events, formal occasions, and special celebrations.
               Through expressive performances and carefully selected music,
               Luciano creates memorable experiences tailored to every audience
-              and event. Perfect for wedding entertainment, live events, and
-              special functions across Australia.
+              and event.
             </p>
 
-            <h3 class="text-center">Where You can Find my Music</h3>
-            <img
-              src="images/spotify-full-logo 1.png"
-              alt="Spotify Logo"
-              class="img-fluid"
-            />
-            <img
-              src="images/youtube-full-logo 1.png"
-              alt="YouTube Logo"
-              class="img-fluid"
-            />
-            <img
-              src="images/bandcamp-full-logo 1.png"
-              alt="Bandcamp Logo"
-              class="img-fluid"
-            />
-            <img
-              src="images/reverbnation-full-logo 1.png"
-              alt="ReverbNation Logo"
-              class="img-fluid"
-            />
+            <h3 class="text-center mt-5 mb-4">Where You Can Find My Music</h3>
+
+            <div class="d-flex flex-wrap justify-content-center gap-4">
+              <img
+                src="images/spotify-full-logo 1.png"
+                class="img-fluid logo-img"
+                alt="Spotify Logo"
+              />
+              <img
+                src="images/youtube-full-logo 1.png"
+                class="img-fluid logo-img"
+                alt="YouTube Logo"
+              />
+              <img
+                src="images/bandcamp-full-logo 1.png"
+                class="img-fluid logo-img"
+                alt="Bandcamp Logo"
+              />
+              <img
+                src="images/reverbnation-full-logo 1.png"
+                class="img-fluid logo-img"
+                alt="ReverbNation Logo"
+              />
+            </div>
           </div>
-          <div class="col-4">
+
+          <!-- Right Column: ReverbNation Widget -->
+          <div class="col-md-4">
             <iframe
               width="100%"
               height="520"
               scrolling="no"
               frameborder="no"
               src="https://www.reverbnation.com/widget_code/html_widget/artist_376718?widget_id=55&pwc[included_songs]=1&context_type=page_object&pwc[branded]=1"
-              style="width: 0px; min-width: 100%; max-width: 100%"
-            ></iframe>
+            >
+            </iframe>
           </div>
-          <div class="row d-flex justify-content-center py-5">
-            <div class="col-4">
-              <img
-                src="images/cover-test-2-image-resize-copy-400x383.jpg"
-                alt=""
-                class="album-cover"
-              />
-            </div>
-            <div class="col-4">
-              <img src="images/cvr3_copy_mid.jpg" class="album-cover" alt="" />
-            </div>
-            <div class="col-4">
-              <img
-                src="images/iat-front-cover.jpg"
-                class="album-cover"
-                alt=""
-              />
-            </div>
+        </div>
+
+        <!-- Album Covers -->
+        <h3 class="text-center mt-5 mb-4">Albums</h3>
+
+        <div class="row justify-content-center g-4">
+          <div class="col-6 col-md-3">
+            <img
+              src="images/cover-test-2-image-resize-copy-400x383.jpg"
+              class="album-cover img-fluid"
+              alt=""
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="images/cvr3_copy_mid.jpg"
+              class="album-cover img-fluid"
+              alt=""
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="images/iat-front-cover.jpg"
+              class="album-cover img-fluid"
+              alt=""
+            />
           </div>
         </div>
       </div>
     </main>
+
     <!-- Footer Section -->
-    <footer class="py-4 myfooter">
-      <div class="container-fluid px-4">
+    <footer class="py-4 myfooter container-fluid">
+      <div class="container">
         <div class="row">
           <!-- Logo -->
           <div
@@ -142,10 +160,9 @@
             />
           </div>
 
-          <!-- Discover -->
+          <!-- Discover (matches header order exactly) -->
           <div class="col-6 col-md-3 mb-3">
             <h5>Discover</h5>
-
             <ul class="nav flex-column">
               <li class="nav-item">
                 <a href="music.html" class="nav-link p-0">Music</a>
@@ -153,24 +170,24 @@
               <li class="nav-item">
                 <a href="videos.html" class="nav-link p-0">Videos</a>
               </li>
-              <!-- <li class="nav-item"><a href="events.html" class="nav-link p-0">Events</a></li> -->
               <li class="nav-item">
                 <a href="gallery.html" class="nav-link p-0">Gallery</a>
               </li>
               <li class="nav-item">
                 <a href="about.html" class="nav-link p-0">About</a>
               </li>
-              <!-- <li class="nav-item"><a href="blog.html" class="nav-link p-0">Blog</a></li> -->
+              <li class="nav-item">
+                <a href="news.html" class="nav-link p-0">News</a>
+              </li>
               <li class="nav-item">
                 <a href="contact.html" class="nav-link p-0">Contact</a>
               </li>
             </ul>
           </div>
 
-          <!-- Social -->
+          <!-- Social & Streaming -->
           <div class="col-6 col-md-3 mb-3">
             <h5>Social & Streaming</h5>
-
             <ul class="nav flex-column">
               <li class="nav-item">
                 <a
@@ -211,7 +228,7 @@
                 <a
                   href="https://www.youtube.com/@lucianomesiti4405"
                   class="nav-link p-0"
-                  >Youtube</a
+                  >YouTube</a
                 >
               </li>
             </ul>
@@ -220,7 +237,6 @@
           <!-- Professional -->
           <div class="col-6 col-md-3 mb-3">
             <h5>Professional</h5>
-
             <ul class="nav flex-column">
               <li class="nav-item">
                 <a href="#" class="nav-link p-0">Press Kit</a>
@@ -245,24 +261,6 @@
           <p class="mb-2 mb-sm-0">
             © 2026 Luciano Mesiti. All rights reserved.
           </p>
-
-          <ul class="list-unstyled d-flex mb-0">
-            <li class="ms-3">
-              <a class="link-body-emphasis" href="#" aria-label="Instagram">
-                <svg class="bi" width="24" height="24">
-                  <use xlink:href="#instagram"></use>
-                </svg>
-              </a>
-            </li>
-
-            <li class="ms-3">
-              <a class="link-body-emphasis" href="#" aria-label="Facebook">
-                <svg class="bi" width="24" height="24" aria-hidden="true">
-                  <use xlink:href="#facebook"></use>
-                </svg>
-              </a>
-            </li>
-          </ul>
         </div>
       </div>
     </footer>

@@ -1,13 +1,17 @@
 @font-face {
   font-family: "Luciano";
-  src: url("../assets/fonts/Luciano/Luciano.ttf");
+  src: url("../assets/fonts/Luciano/Luciano.ttf") format("truetype");
 }
 @font-face {
-  font-family: "BodyFont";
-  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf");
+  font-family: "BreeSerif";
+  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "ZillaSlab";
+  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf") format("truetype");
 }
 body {
-  font-family: "BodyFont";
+  font-family: "ZillaSlab", serif;
   margin: 0;
   padding: 0;
   background-color: #faf9f6;
@@ -42,6 +46,35 @@ main {
   padding-bottom: 0 !important;
   margin-bottom: 0 !important;
 }
+.mynav .nav-link {
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+.mynav .nav-link::before, .mynav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #a6a6a6;
+  transition: all 0.5s;
+}
+.mynav .nav-link::before {
+  top: 0;
+  left: 0;
+}
+.mynav .nav-link::after {
+  bottom: 0;
+  right: 0;
+}
+.mynav .nav-link:hover::before {
+  width: 100%;
+  transition: width 0.25s ease-in-out;
+}
+.mynav .nav-link:hover::after {
+  width: 100%;
+  transition: width 0.25s ease-in-out 0.25s;
+}
 
 .nav-item .nav-link {
   color: white;
@@ -54,8 +87,6 @@ main {
   font-size: 4em;
   text-decoration: none;
   transition: all 0.3s ease;
-  padding-bottom: 0 !important;
-  margin-bottom: 0 !important;
 }
 .site-logo:hover {
   transform: scale(1.03);
@@ -77,6 +108,13 @@ main {
 .footer-logo {
   max-width: 250px;
   height: auto;
+}
+
+.logo-img {
+  max-width: 180px;
+  height: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 
 .gallery-card {
@@ -112,7 +150,139 @@ h6 {
   height: 300px;
 }
 
+h1 {
+  font-size: 5rem;
+}
+
+h2 {
+  font-size: 3rem;
+}
+
+h3 {
+  font-size: 2rem;
+}
+
+p {
+  font-size: 16px;
+}
+
+.bgimage {
+  width: 100%;
+  height: 500px;
+  background: url("../images/luciano-mesiti-fp_00.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.bgimage h5 {
+  color: white;
+  text-shadow: 2px 2px #333;
+}
+
+.home-h1 {
+  color: white;
+}
+
+.home-p {
+  color: white;
+}
+
+.card {
+  width: 18rem;
+}
+
+.bandcamp-button {
+  background-color: #1da0c3;
+  color: white;
+  border-radius: 6px;
+  width: 150px;
+}
+
+iframe {
+  width: 520px;
+  height: 500px;
+}
+
+button {
+  width: 150px;
+  border-radius: 6px;
+  height: 50px;
+}
+
+.custom-btn1 {
+  background-color: #be3b00;
+  color: white;
+  border-color: #be3b00;
+  transition: all 0.3s ease;
+}
+.custom-btn1:hover {
+  background-color: rgb(139, 43.1631578947, 0);
+  border-color: rgb(139, 43.1631578947, 0);
+  color: white;
+}
+
+.custom-btn2 {
+  background-color: #445766;
+  color: white;
+  border-color: #445766;
+  transition: all 0.3s ease;
+}
+.custom-btn2:hover {
+  background-color: rgb(47.6, 60.9, 71.4);
+  border-color: rgb(47.6, 60.9, 71.4);
+  color: white;
+}
+
+.spotify-button {
+  background-color: #1db954;
+  color: white;
+  border-radius: 6px;
+  width: 150px;
+}
+
+.music-card {
+  width: 100%;
+  height: 35%;
+}
+
+.platform-bank {
+  margin-top: 1rem;
+}
+
+.platform-card {
+  min-height: 120px;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: #f8f5ef;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  text-decoration: none;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.platform-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12);
+}
+
+.platform-card img {
+  max-width: 90px;
+  max-height: 40px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.platform-card span {
+  font-weight: 600;
+}
+
 .calendar-image {
-  width: 500px;
-  height: auto;
+  width: 600px;
+  height: 600px;
 }/*# sourceMappingURL=style.css.map */

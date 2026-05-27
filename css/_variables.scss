@@ -1,11 +1,11 @@
 // Colors
-$color-primary: #be3b00;      // used for header
-$color-secondary: #445766;    //  used for footer
-$color-background: #faf9f6;   // used for site bg
+$color-primary: #be3b00; // used for header
+$color-secondary: #445766; //  used for footer
+$color-background: #faf9f6; // used for site bg
 
 // Typography
-$font-heading: "Luciano";       // Site Logo
-$font-body: "BodyFont";         
+$font-heading: "Luciano"; // Site Logo
+$body-font: "ZillaSlab", serif;
 
 // Radii
 $radius-sm: 6px;
@@ -13,11 +13,15 @@ $radius-md: 12px;
 $radius-lg: 20px;
 
 // Shadows
-$shadow-sm: 0 4px 12px rgba(0,0,0,0.15);
-$shadow-md: 0 8px 24px rgba(0,0,0,0.25);
-$shadow-lg: 0 12px 32px rgba(0,0,0,0.35);
+$shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.15);
+$shadow-md: 0 8px 24px rgba(0, 0, 0, 0.25);
+$shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.35);
 
 // Desaturation
 $desat-light: 40%;
 $desat-medium: 70%;
 $desat-heavy: 100%;
+
+//Custom Button Colours
+$custom-btn-1: #be3b00; // Primary
+$custom-btn-2: #445766; // Secondary
