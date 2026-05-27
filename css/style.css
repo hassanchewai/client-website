@@ -92,6 +92,12 @@ main {
   transform: scale(1.03);
 }
 
+.disco-sect img {
+  aspect-ratio: 1/1;
+  width: 100%;
+  height: 100%;
+}
+
 .myfooter {
   background-color: #445766;
   color: white;
