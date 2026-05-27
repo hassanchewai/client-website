@@ -132,7 +132,8 @@ main {
 }
 
 //Album covers
-.disco-sect { //Retains ratio no distortion
+.disco-sect {
+  //Retains ratio no distortion
   img {
     aspect-ratio: 1/1;
     width: 100%;
@@ -333,4 +334,10 @@ iframe {
 
 .platform-card span {
   font-weight: 600;
+}
+
+.booking-section {
+  background-color: $second-background-color;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-md;
 }
