@@ -38,9 +38,9 @@ body::before {
   position: fixed;
   inset: 0;
   background-image: url("../images/bg.svg");
-  background-size: auto;
+  background-size: contain; //contains size through all screens
   background-repeat: no-repeat;
-  background-position: right center;
+  background-position: top 200px right; //positions in lower right corner
 
   opacity: 0.03; /* fade strength */
   filter: brightness(1.6) saturate(0.3); /* lighten + soften */
