@@ -232,4 +232,15 @@ button {
   background-color: rgb(47.6, 60.9, 71.4);
   border-color: rgb(47.6, 60.9, 71.4);
   color: white;
+}
+
+.spotify-button {
+  background-color: #1db954;
+  color: white;
+  border-radius: 6px;
+  width: 150px;
+}
+
+.music-card {
+  width: 100%;
 }/*# sourceMappingURL=style.css.map */
