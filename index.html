@@ -9,47 +9,28 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header>
-      <nav class="navbar navbar-expand-lg mynav px-5">
-        <a class="site-logo" href="index.html">Luciano Mesiti</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-toggle="collapse"
-          data-target="#navbarCollapse"
-          aria-controls="navbarCollapse"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-          <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-lg-3">
-            <li class="nav-item">
-              <a class="nav-link" href="music.html">Music</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="videos.html">Videos</a>
-            </li>
-            <!-- <li class="nav-item">
-              <a class="nav-link" href="events.html">Events</a>
-            </li> -->
-            <li class="nav-item">
-              <a class="nav-link" href="gallery.html">Gallery</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="about.html">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="news.html">News</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </nav>
+   <header>
+        <nav class="navbar navbar-expand-lg mynav container-fluid">
+            <div class="container">
+                <a class="site-logo" href="index.html">Luciano Mesiti</a>
+ 
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+ 
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+                        <li class="nav-item"><a class="nav-link" href="music.html">Music</a></li>
+                        <li class="nav-item"><a class="nav-link" href="videos.html">Videos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
       <section class="bgimage">
         <div class="container-fluid">
           <div class="row">
@@ -102,9 +83,25 @@
           </div>
           <!--This will be where our music section will be-->
           <div class="col-7">
-            <h2 >Music (This is where we'll put the music cards)</h2>
+            <h2 >Music </h2>
             <p>
             You can find Luciano's music on Spotify, Bandcamp, and ReverbNation.</p>
+            <div class="card mb-3" style="width: 600px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="images/spotify-big-logo.png" class="img-fluid rounded-start" alt="Spotify logo">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h3 class="card-title">Spotify</h3>
+        <p class="card-text">Luciano Mesiti is active on Spotify </p>
+        
+        <button class="spotify-button">Find More on Spotify</button>
+      </div>
+    </div>
+    
+  </div>
+</div>
 
           </div>
           
