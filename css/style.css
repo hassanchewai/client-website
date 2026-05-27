@@ -3,12 +3,24 @@
   src: url("../assets/fonts/Luciano/Luciano.ttf") format("truetype");
 }
 @font-face {
+  font-family: "Fasthand";
+  src: url("../assets/fonts/Fasthand/Fasthand-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "EncodeSans";
+  src: url("../assets/fonts/EncodeSans/") format("truetype");
+}
+@font-face {
   font-family: "BreeSerif";
-  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/Bree_Serif/BreeSerif-Regular.ttf") format("truetype");
 }
 @font-face {
   font-family: "ZillaSlab";
   src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "LibreBaskerville";
+  src: url("../assets/fonts/Libre_Baskerville/static/LibreBaskerville-Regular.ttf") format("truetype");
 }
 body {
   font-family: "ZillaSlab", serif;

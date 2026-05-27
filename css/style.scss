@@ -1,13 +1,25 @@
 @import "variables";
+
 // Fonts
+
 @font-face {
   font-family: "Luciano";
   src: url("../assets/fonts/Luciano/Luciano.ttf") format("truetype");
 }
 
 @font-face {
+  font-family: "Fasthand";
+  src: url("../assets/fonts/Fasthand/Fasthand-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "EncodeSans";
+  src: url("../assets/fonts/EncodeSans/") format("truetype");
+}
+
+@font-face {
   font-family: "BreeSerif";
-  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf")
+  src: url("../assets/fonts/Bree_Serif/BreeSerif-Regular.ttf")
     format("truetype");
 }
 
@@ -17,10 +29,14 @@
     format("truetype");
 }
 
-// src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf");
-//I commented out bree seriff because i wanted to experiment with zillaslab again but feel free to switch back
+@font-face {
+  font-family: "LibreBaskerville";
+  src: url("../assets/fonts/Libre_Baskerville/static/LibreBaskerville-Regular.ttf")
+    format("truetype");
+}
 
 // Global layout
+
 body {
   font-family: $body-font;
   margin: 0;
