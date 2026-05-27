@@ -7,12 +7,14 @@
 
 @font-face {
   font-family: "BreeSerif";
-  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf")
+    format("truetype");
 }
 
 @font-face {
   font-family: "ZillaSlab";
-  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf")
+    format("truetype");
 }
 
 // src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf");
@@ -135,8 +137,8 @@ main {
 }
 
 .logo-img {
-  max-width: 180px;   // or 200px if you want them bigger
-  height: auto;       // prevents squishing
+  max-width: 180px; // or 200px if you want them bigger
+  height: auto; // prevents squishing
   object-fit: contain;
 }
 
@@ -192,18 +194,6 @@ h3 {
 p {
   font-size: 16px;
 }
-.custom-btn1 {
-  background-color: $custom-btn-1;
-  color: white;
-  border-color: $custom-btn-1;
-  transition: all 0.3s ease;
-
-  &:hover {
-    background-color: darken($custom-btn-1, 10%);
-    border-color: darken($custom-btn-1, 10%);
-    color: white;
-  }
-}
 
 .bgimage {
   width: 100%;
@@ -221,11 +211,54 @@ p {
 .home-h1 {
   color: white;
 }
-
 .home-p {
   color: white;
 }
 
 .card {
   width: 18rem;
+}
+
+.bandcamp-button {
+  background-color: #1da0c3;
+  color: white;
+  border-radius: $radius-sm;
+  width: 150px;
+}
+
+iframe {
+  width: 520px;
+  height: 500px;
+}
+
+button {
+  width: 150px;
+  border-radius: $radius-sm;
+  height: 50px;
+}
+
+.custom-btn1 {
+  background-color: $custom-btn-1;
+  color: white;
+  border-color: $custom-btn-1;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: darken($custom-btn-1, 10%);
+    border-color: darken($custom-btn-1, 10%);
+    color: white;
+  }
+}
+
+.custom-btn2 {
+  background-color: $custom-btn-2;
+  color: white;
+  border-color: $custom-btn-2;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: darken($custom-btn-2, 10%);
+    border-color: darken($custom-btn-2, 10%);
+    color: white;
+  }
 }
