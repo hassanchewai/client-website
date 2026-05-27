@@ -3,12 +3,24 @@
   src: url("../assets/fonts/Luciano/Luciano.ttf") format("truetype");
 }
 @font-face {
+  font-family: "Fasthand";
+  src: url("../assets/fonts/Fasthand/Fasthand-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "EncodeSans";
+  src: url("../assets/fonts/EncodeSans/") format("truetype");
+}
+@font-face {
   font-family: "BreeSerif";
-  src: url("../assets/fonts/Bree_Serif,Fasthand/BreeSerif-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/Bree_Serif/BreeSerif-Regular.ttf") format("truetype");
 }
 @font-face {
   font-family: "ZillaSlab";
   src: url("../assets/fonts/Zilla_Slab/ZillaSlab-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "LibreBaskerville";
+  src: url("../assets/fonts/Libre_Baskerville/static/LibreBaskerville-Regular.ttf") format("truetype");
 }
 body {
   font-family: "ZillaSlab", serif;
@@ -27,9 +39,9 @@ body::before {
   position: fixed;
   inset: 0;
   background-image: url("../images/bg.svg");
-  background-size: auto;
+  background-size: contain;
   background-repeat: no-repeat;
-  background-position: right center;
+  background-position: top 200px right;
   opacity: 0.03; /* fade strength */
   filter: brightness(1.6) saturate(0.3); /* lighten + soften */
   pointer-events: none;
@@ -146,8 +158,11 @@ h6 {
 }
 
 .album-cover {
-  width: 300px;
-  height: 300px;
+  aspect-ratio: 1/1;
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
 h1 {
@@ -169,7 +184,7 @@ p {
 .bgimage {
   width: 100%;
   height: 500px;
-  background: url("../images/luciano-mesiti-fp_00.jpg");
+  background: url("../images/mandolin-hero.png");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -189,7 +204,7 @@ p {
 }
 
 .card {
-  width: 18rem;
+  height: 100%;
 }
 
 .bandcamp-button {
@@ -204,17 +219,14 @@ iframe {
   height: 500px;
 }
 
-button {
-  width: 150px;
-  border-radius: 6px;
-  height: 50px;
-}
-
 .custom-btn1 {
   background-color: #be3b00;
   color: white;
   border-color: #be3b00;
   transition: all 0.3s ease;
+  width: 150px;
+  border-radius: 6px;
+  height: 50px;
 }
 .custom-btn1:hover {
   background-color: rgb(139, 43.1631578947, 0);
@@ -227,6 +239,9 @@ button {
   color: white;
   border-color: #445766;
   transition: all 0.3s ease;
+  width: 150px;
+  border-radius: 6px;
+  height: 50px;
 }
 .custom-btn2:hover {
   background-color: rgb(47.6, 60.9, 71.4);
@@ -282,7 +297,9 @@ button {
   font-weight: 600;
 }
 
-.calendar-image {
-  width: 600px;
-  height: 600px;
+.booking-section {
+  background-color: #fcfaf7;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  padding: 2rem;
 }/*# sourceMappingURL=style.css.map */
