@@ -46,13 +46,12 @@ main {
   padding-bottom: 0 !important;
   margin-bottom: 0 !important;
 }
-.mynav a {
+.mynav .nav-link {
   text-decoration: none;
   position: relative;
   overflow: hidden;
 }
-.mynav a::before,
-.mynav a::after {
+.mynav .nav-link::before, .mynav .nav-link::after {
   content: "";
   position: absolute;
   width: 0;
@@ -60,19 +59,19 @@ main {
   background: #a6a6a6;
   transition: all 0.5s;
 }
-.mynav a::before {
+.mynav .nav-link::before {
   top: 0;
   left: 0;
 }
-.mynav a::after {
+.mynav .nav-link::after {
   bottom: 0;
   right: 0;
 }
-.mynav a:hover::before {
+.mynav .nav-link:hover::before {
   width: 100%;
   transition: width 0.25s ease-in-out;
 }
-.mynav a:hover::after {
+.mynav .nav-link:hover::after {
   width: 100%;
   transition: width 0.25s ease-in-out 0.25s;
 }
@@ -88,8 +87,6 @@ main {
   font-size: 4em;
   text-decoration: none;
   transition: all 0.3s ease;
-  padding-bottom: 0 !important;
-  margin-bottom: 0 !important;
 }
 .site-logo:hover {
   transform: scale(1.03);

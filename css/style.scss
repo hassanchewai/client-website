@@ -59,42 +59,42 @@ main {
   margin: 0;
   padding-bottom: 0 !important;
   margin-bottom: 0 !important;
-  //Navbar Hover effects //
 
-  a {
+  // Hover underline animation ONLY for nav links
+  .nav-link {
     text-decoration: none;
     position: relative;
     overflow: hidden;
-  }
 
-  a::before,
-  a::after {
-    content: "";
-    position: absolute;
-    width: 0;
-    height: 2px;
-    background: #a6a6a6;
-    transition: all 0.5s;
-  }
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: #a6a6a6;
+      transition: all 0.5s;
+    }
 
-  a::before {
-    top: 0;
-    left: 0;
-  }
+    &::before {
+      top: 0;
+      left: 0;
+    }
 
-  a::after {
-    bottom: 0;
-    right: 0;
-  }
+    &::after {
+      bottom: 0;
+      right: 0;
+    }
 
-  a:hover::before {
-    width: 100%;
-    transition: width 0.25s ease-in-out;
-  }
+    &:hover::before {
+      width: 100%;
+      transition: width 0.25s ease-in-out;
+    }
 
-  a:hover::after {
-    width: 100%;
-    transition: width 0.25s ease-in-out 0.25s;
+    &:hover::after {
+      width: 100%;
+      transition: width 0.25s ease-in-out 0.25s;
+    }
   }
 }
 
@@ -109,8 +109,6 @@ main {
   font-size: 4em;
   text-decoration: none;
   transition: all 0.3s ease;
-  padding-bottom: 0 !important;
-  margin-bottom: 0 !important;
 
   &:hover {
     transform: scale(1.03);
