@@ -8,7 +8,7 @@
 }
 @font-face {
   font-family: "EncodeSans";
-  src: url("../assets/fonts/EncodeSans/") format("truetype");
+  src: url("../assets/fonts/EncodeSans/EncodeSans-Regular.ttf") format("truetype");
 }
 @font-face {
   font-family: "BreeSerif";
@@ -27,7 +27,7 @@
   src: url(../assets/fonts/Lora/Lora-VariableFont_wght.ttf) format("truetype");
 }
 body {
-  font-family: "Lora";
+  font-family: "EncodeSans", sans-seriff;
   margin: 0;
   padding: 0;
   background-color: #fcfaf7;
@@ -213,6 +213,7 @@ p {
 
 .home-h1 {
   color: white;
+  font-size: 3.7rem;
 }
 
 .home-p {
@@ -321,7 +322,8 @@ iframe {
 
 .collapse-button {
   background-color: none;
-  border-color: #333;
+  border: none;
+  border-bottom: 2px solid #333;
 }
 
 .reverbnation-player {
