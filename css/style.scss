@@ -264,19 +264,17 @@ iframe {
 }
 
 .custom-btn1 {
-  background-color: $custom-btn-1;
+  background: #7a4b63;
   color: white;
-  border-color: $custom-btn-1;
-  transition: all 0.3s ease;
-  width: 150px;
+  border: none;
   border-radius: $radius-sm;
-  height: 50px;
+  padding: 0.9rem 1.8rem;
+  transition: 0.3s;
+}
 
-  &:hover {
-    background-color: darken($custom-btn-1, 10%);
-    border-color: darken($custom-btn-1, 10%);
-    color: white;
-  }
+.custom-btn1:hover {
+  background: #653a50;
+  transform: translateY(-2px);
 }
 
 .custom-btn2 {
