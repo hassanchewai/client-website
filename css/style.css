@@ -22,11 +22,15 @@
   font-family: "LibreBaskerville";
   src: url("../assets/fonts/Libre_Baskerville/static/LibreBaskerville-Regular.ttf") format("truetype");
 }
+@font-face {
+  font-family: "Lora";
+  src: url(../assets/fonts/Lora/Lora-VariableFont_wght.ttf) format("truetype");
+}
 body {
-  font-family: "ZillaSlab", serif;
+  font-family: "Lora";
   margin: 0;
   padding: 0;
-  background-color: #faf9f6;
+  background-color: #fcfaf7;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -53,7 +57,7 @@ main {
 }
 
 .mynav {
-  background-color: #be3b00;
+  background-color: #5a2940;
   margin: 0;
   padding-bottom: 0 !important;
   margin-bottom: 0 !important;
@@ -62,6 +66,7 @@ main {
   text-decoration: none;
   position: relative;
   overflow: hidden;
+  color: #fdf8f2;
 }
 .mynav .nav-link::before, .mynav .nav-link::after {
   content: "";
@@ -105,7 +110,7 @@ main {
 }
 
 .myfooter {
-  background-color: #445766;
+  background-color: #3f1c2d;
   color: white;
 }
 
@@ -170,7 +175,7 @@ h1 {
 }
 
 h2 {
-  font-size: 3rem;
+  font-size: 2.5rem;
 }
 
 h3 {
@@ -178,7 +183,7 @@ h3 {
 }
 
 p {
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .bgimage {
@@ -302,4 +307,20 @@ iframe {
   border-radius: 20px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
   padding: 2rem;
+}
+
+.collapse-button {
+  background-color: none;
+  border-color: #333;
+}
+
+.reverbnation-player {
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.calendar-image {
+  width: 520px;
 }/*# sourceMappingURL=style.css.map */
