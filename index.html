@@ -11,59 +11,65 @@
 </head>
 
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg mynav container-fluid">
-            <div class="container">
-                <a class="site-logo" href="index.html">Luciano Mesiti</a>
+<header>
+  <nav class="navbar navbar-expand-lg mynav container-fluid">
+    <div class="container">
+      <a class="site-logo" href="index.html">Luciano Mesiti</a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
-                    aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarCollapse">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
-                        <li class="nav-item"><a class="nav-link" href="music.html">Music</a></li>
-                        <li class="nav-item"><a class="nav-link" href="videos.html">Videos</a></li>
-                        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-        <section class="bgimage">
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 py-5">
-                        <!-- Hassan Chewai - This will work on all screen sizes. See the github link I sent. Feel free to add in better CTA-->
-                        <h1 class="home-h1 ">
-                            Welcome to Luciano Mesiti's Website
-                        </h1>
-                        <p class=" lead home-p">
-                            Singer • Songwriter • Mandolin Performer
-                        </p>
-                        <p class=" lead home-p">Elegant live music for weddings, events, and special occasions.</p>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+        aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-                    </div>
-                    <div class="d-flex justify-content-start gap-3 ">
-                       <a href="contact.html" class="custom-btn1 mt-3 d-inline-flex align-items-center justify-content-center text-decoration-none">
-  Book Now
-</a>
-                        <a href="music.html" class="custom-btn2 custom-btn1 mt-3 d-inline-flex align-items-center justify-content-center text-decoration-none ">
-                            Listen to My Music
-                        </a>
-                    </div>
-                </div>
-        </section>
-    </header>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="music.html">Music</a></li>
+          <li class="nav-item"><a class="nav-link" href="videos.html">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="bgimage">
+    <div class="container">
+      <div class="row">
+
+        <!-- TEXT COLUMN -->
+        <div class="col-12 py-5">
+          <h1 class="home-h1">Welcome to Luciano Mesiti's Website</h1>
+          <p class="lead home-p">Singer • Songwriter • Mandolin Performer</p>
+          <p class="lead home-p">Elegant live music for weddings, events, and special occasions.</p>
+        </div>
+
+        <!-- BUTTONS COLUMN (FIXED) -->
+        <div class="col-12 d-flex flex-wrap justify-content-start gap-3">
+          <a href="contact.html"
+            class="custom-btn1 mt-3 d-inline-flex align-items-center justify-content-center text-decoration-none">
+            Book Now
+          </a>
+
+          <a href="music.html"
+            class="custom-btn2 custom-btn1 mt-3 d-inline-flex align-items-center justify-content-center text-decoration-none">
+            Listen to My Music
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</header>
+
     <!-- Main Content -->
     <main class="container py-5">
 
         <!-- Who is Luciano -->
-        <div class="row align-items-center mb-5">
+        <div class="row align-items-center my-5">
             <div class="col-12 col-md-6">
-                <h2 class="py-2">Who is Luciano?</h2>
+                <h2 class="section-title">Who is Luciano?</h2>
                 <p>
                     Luciano is a Sydney-based singer-songwriter and guitarist,
                     performing at parties, public events, functions, and church
@@ -75,78 +81,143 @@
 
             <div class="col-12 col-md-6">
                 <img src="images/luciano-mesiti-fp_01.jpg" alt="Luciano Mesiti performing"
-                    class="img-fluid rounded home-img" />
+                    class="img-fluid rounded home-img">
             </div>
         </div>
 
-        
+        <hr class="my-5">
+
 
 
         <!-- Music Player + Platforms -->
-        <div class="row align-items-center py-5">
+        <div class="row align-items-center my-5 gx-0 gy-4">
 
-            <!-- ReverbNation Player -->
-            <div class="col-12 col-lg-5 mb-4 mb-lg-0">
+            <!-- ReverbNation Player (no gutter, no padding) -->
+            <div class="col-12 col-lg-5">
                 <iframe scrolling="no" frameborder="0"
                     src="https://www.reverbnation.com/widget_code/html_widget/artist_376718?widget_id=55&pwc[included_songs]=1&context_type=page_object&pwc[branded]=1"
-                    class="reverbnation-player"></iframe>
+                    class="reverbnation-player w-100">
+                </iframe>
             </div>
 
-            <!-- Streaming Platforms -->
-            <div class="col-12 col-lg-7">
-                <h2>Luciano's Music Platforms</h2>
-                <p class="lead">
+            <!-- Streaming Platforms (slight padding for readability) -->
+            <div class="col-12 col-lg-7 px-3">
+                <h2 class="section-title">Luciano's Music Platforms</h2>
+                <p>
                     Listen to Luciano’s music across his official streaming and social platforms.
+                    Explore his latest recordings, live sessions, and fan‑favourite performances
+                    as he continues to share new music throughout the year.
                 </p>
 
-                <div class="row g-3 platform-bank">
+                <div class="row g-3 platform-bank text-center">
 
-                    <!-- Spotify -->
                     <div class="col-6">
                         <a href="https://open.spotify.com/artist/7FG16zgEvrIIZcNIUAQO1x" class="platform-card">
-                            <img src="images/smaller-spotify-music-logo.png" alt="Spotify logo">
+                            <img src="images/spotify-button-128.png" alt="Spotify logo">
                             <span>Spotify</span>
                         </a>
                     </div>
 
-                    <!-- YouTube -->
                     <div class="col-6">
                         <a href="https://www.youtube.com/@lucianomesiti4405" class="platform-card">
-                            <img src="images/youtube-full-logo.png" alt="YouTube logo">
+                            <img src="images/youtube-button-128.png" alt="YouTube logo">
                             <span>YouTube</span>
                         </a>
                     </div>
 
-                    <!-- Bandcamp -->
                     <div class="col-6">
                         <a href="https://lucianomesiti.bandcamp.com/" class="platform-card">
-                            <img src="images/smaller-bandcamp-music-logo.png" alt="Bandcamp logo">
+                            <img src="images/bandcamp-button-128.png" alt="Bandcamp logo">
                             <span>Bandcamp</span>
                         </a>
                     </div>
 
-                    <!-- ReverbNation -->
                     <div class="col-6">
                         <a href="https://www.reverbnation.com/lucianomesiti" class="platform-card">
-                            <img src="images/smaller-reverbnation-music-logo.png" alt="ReverbNation logo">
+                            <img src="images/reverb-button-128.png" alt="ReverbNation logo">
                             <span>ReverbNation</span>
                         </a>
                     </div>
 
                 </div>
             </div>
+
         </div>
 
-        
+        <hr class="my-5">
+
+        <!-- News Section -->
+        <h2 class="text-center">The Latest on Luciano Mesiti</h2>
+        <p class="text-center">Stay up to date with Luciano’s newest releases, performances, and musical projects.</p>
+
+        <div class="row g-4 my-5">
+
+            <!-- Card 1 -->
+            <div class="col-12 col-lg-4">
+                <div class="card h-100">
+                    <img src="images/youtube-everything-i-own.jpg" class="card-img-top"
+                        alt="Everything I Own - Luciano Mesiti">
+
+                    <div class="card-body d-flex flex-column text-center">
+                        <h3 class="card-title">Latest Release 1</h3>
+                        <p class="card-text">
+                            Some quick example text to build on the card title and make up the bulk of
+                            the card’s content.
+                        </p>
+
+                        <a href="article.html" class="btn custom-btn1 mt-auto mx-auto">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-lg-4">
+                <div class="card h-100">
+                    <img src="images/youtube-ventura-highway.jpg" class="card-img-top"
+                        alt="Ventura Highway - Luciano Mesiti">
+
+                    <div class="card-body d-flex flex-column text-center">
+                        <h3 class="card-title">Latest Release 2</h3>
+                        <p class="card-text">
+                            Some quick example text to build on the card title and make up the bulk of
+                            the card’s content.
+                        </p>
+
+                        <a href="article.html" class="btn custom-btn1 mt-auto mx-auto">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-lg-4">
+                <div class="card h-100">
+                    <img src="images/youtube-fathers-mandolin-in-tuscany.jpg" class="card-img-top"
+                        alt="Father's Mandolin in Tuscany - Luciano Mesiti">
+
+                    <div class="card-body d-flex flex-column text-center">
+                        <h3 class="card-title">Latest Release 3</h3>
+                        <p class="card-text">
+                            Some quick example text to build on the card title and make up the bulk of
+                            the card’s content.
+                        </p>
+
+                        <a href="article.html" class="btn custom-btn1 mt-auto mx-auto">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="my-5">
+
 
 
         <!-- Booking Section -->
-        <div class="row align-items-center py-5 booking-section py-6">
+        <div class="row align-items-center my-5">
 
-            <!-- Booking Text -->
             <div class="col-12 col-md-6">
-                <h2>Book Luciano for Your Event</h2>
-                <p class="lead">
+                <h2 class="section-title">Book Luciano for Your Event</h2>
+                <p>
                     Whether it’s a wedding, private function, or special celebration,
                     Luciano brings elegance, warmth, and unforgettable live music to every occasion.
                 </p>
@@ -155,12 +226,9 @@
                     the perfect musical atmosphere for your event.
                 </p>
 
-                <button a href="contact.html" class="custom-btn1 mt-3">
-                    Book Now
-                </button>
+                <a href="contact.html" class="custom-btn1">Book Now</a>
             </div>
 
-            <!-- Booking Image -->
             <div class="col-12 col-md-6 mt-4 mt-md-0">
                 <img src="images/luciano-booking.jpg" alt="Luciano performing live at an event"
                     class="img-fluid rounded">
@@ -168,42 +236,8 @@
 
         </div>
 
-        <!--News Section 3 Cards only-->
-        <div class="row align-items-center">
-            <h2 class="text-center py-5"> The Latest on Luciano Mesiti</h2>
-            <div class="col-12 col-lg-4">
-                <div class="card">
-  <img src="images/youtube-everything-i-own.jpg" class="card-img-top" alt="Latest Release 1">
-  <div class="card-body">
-    <h3 class="card-title">Latest Release 1</h3>
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-    <button class="custom-btn1">Go somewhere</button>
-  </div>
-</div>  
-
-            </div>
-             <div class="col-12 col-lg-4">
-                <div class="card">
-  <img src="images/youtube-ventura-highway.jpg" class="card-img-top" alt="Latest Release 1">
-  <div class="card-body">
-    <h3 class="card-title">Latest Release 2</h3>
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-    <button href="#" class="custom-btn1">Go somewhere</button>
-  </div>
-</div>
-
-        </div>
-         <div class="col-12 col-lg-4">
-                <div class="card">
-  <img src="images/youtube-fathers-mandolin-in-tuscany.jpg" class="card-img-top" alt="Latest Release 1">
-  <div class="card-body">
-    <h3 class="card-title">Latest Release 3</h3>
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-    <button href="#" class="custom-btn1">Go somewhere</button>
-  </div>
-</div>
-
     </main>
+
 
     <!-- Footer Section -->
     <footer class="py-4 myfooter container-fluid">
@@ -265,11 +299,6 @@
             <!-- Bottom Bar -->
             <div class="d-flex flex-column flex-sm-row justify-content-between pt-3 mt-3 border-top">
                 <p class="mb-2 mb-sm-0">© 2026 Luciano Mesiti. All rights reserved.</p>
-
-                <ul class="list-unstyled d-flex mb-0">
-                    <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Instagram">Instagram</a></li>
-                    <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Facebook">Facebook</a></li>
-                </ul>
             </div>
 
         </div>
