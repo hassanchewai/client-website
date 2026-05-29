@@ -23,7 +23,7 @@
   src: url("../assets/fonts/Libre_Baskerville/static/LibreBaskerville-Regular.ttf") format("truetype");
 }
 body {
-  font-family: "ZillaSlab", serif;
+  font-family: "LibreBaskerville", serif;
   margin: 0;
   padding: 0;
   background-color: #faf9f6;
@@ -53,7 +53,7 @@ main {
 }
 
 .mynav {
-  background-color: #be3b00;
+  background-color: #9a3304;
   margin: 0;
   padding-bottom: 0 !important;
   margin-bottom: 0 !important;
@@ -105,7 +105,7 @@ main {
 }
 
 .myfooter {
-  background-color: #445766;
+  background-color: #364879;
   color: white;
 }
 
