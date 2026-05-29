@@ -195,17 +195,6 @@ p {
   background-size: cover;
 }
 
-.music-bg {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  height: 500px;
-  background-image: url("../images/luciano-mesiti-fp_02.jpg");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-}
-
 .bgimage h5 {
   color: white;
   text-shadow: 2px 2px #333;
@@ -335,4 +324,30 @@ iframe {
 
 .calendar-image {
   width: 520px;
+}
+
+.album-slider {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.album-slide-img {
+  width: 650px;
+  max-width: 600px;
+  aspect-ratio: 1/1;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 12px;
+}
+
+.album-slider .carousel-control-prev,
+.album-slider .carousel-control-next {
+  width: 15%;
+}
+
+.album-slider .carousel-control-prev-icon,
+.album-slider .carousel-control-next-icon {
+  background-color: #521834;
+  border-radius: 50%;
+  padding: 1.2rem;
 }/*# sourceMappingURL=style.css.map */
