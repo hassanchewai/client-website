@@ -483,3 +483,21 @@ iframe {
   overflow: hidden;
   border-radius: 16px;
 }
+
+/* Mobile-only footer dividers */
+@media (max-width: 767px) {
+    .myfooter h5 {
+        text-align: center;        /* centers the heading */
+        padding-bottom: 10px;
+        margin-bottom: 5px;
+    }
+
+    .myfooter h5::after {
+        content: "";
+        display: block;
+        width: 200px;               /* adjust width here */
+        height: 2px;
+        background: rgba(255, 255, 255, 0.3);
+        margin: 8px auto 0 auto;   /* centers the line */
+    }
+}
