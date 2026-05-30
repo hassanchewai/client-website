@@ -397,4 +397,76 @@ iframe {
 .video-thumb:hover {
   transform: scale(1.02);
   filter: saturate(1.2) brightness(1.05);
+}
+
+.custom-media-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-areas: "featured-video featured-video featured-video featured-video featured-video featured-video featured-image featured-image featured-image featured-image featured-image featured-image" "featured-video featured-video featured-video featured-video featured-video featured-video second-image second-image second-image third-image third-image third-image" "second-video second-video second-video second-video second-video second-video fourth-image fourth-image fourth-image fourth-image fourth-image fourth-image";
+  gap: 1rem;
+}
+
+.custom-media-grid > div {
+  min-height: 260px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.custom-media-grid img,
+.custom-media-grid iframe {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.featured-video {
+  grid-area: featured-video;
+}
+
+.featured-image {
+  grid-area: featured-image;
+}
+
+.second-image {
+  grid-area: second-image;
+}
+
+.third-image {
+  grid-area: third-image;
+}
+
+.second-video {
+  grid-area: second-video;
+}
+
+.fourth-image {
+  grid-area: fourth-image;
+}
+
+.media-tile {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.media-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1rem;
+  color: white;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+}
+
+.media-overlay h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.media-overlay p {
+  font-size: 0.95rem;
+  margin-bottom: 0;
 }/*# sourceMappingURL=style.css.map */
