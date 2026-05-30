@@ -510,3 +510,37 @@ iframe {
     gap: 1rem;
   }
 }
+
+.tracklist li {
+    display: flex;
+    align-items: center;
+    font-size: 1.15rem; /* slightly bigger */
+    margin-bottom: 6px;
+}
+
+.track-num {
+    font-weight: 600;
+    margin-right: 0.5rem;
+}
+
+.track-title {
+    flex: 1;
+    position: relative;
+    padding-right: 10px;
+}
+
+.track-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 4px;
+    border-bottom: 1px dotted #ccc;
+    z-index: -1;
+}
+
+.track-time {
+    margin-left: 10px;
+    background: transparent; /* hides the dotted line behind it */
+    padding-left: 6px;
+}
