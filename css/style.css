@@ -227,6 +227,7 @@ iframe {
   width: 150px;
   border-radius: 6px;
   height: 50px;
+  box-shadow: 2px 2px rgba(32, 0, 0, 0.337254902);
 }
 .custom-btn1:hover {
   background-color: rgb(139, 43.1631578947, 0);
@@ -242,6 +243,7 @@ iframe {
   width: 150px;
   border-radius: 6px;
   height: 50px;
+  box-shadow: 2px 2px rgba(32, 0, 0, 0.337254902);
 }
 .custom-btn2:hover {
   background-color: rgb(47.6, 60.9, 71.4);

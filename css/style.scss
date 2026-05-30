@@ -256,6 +256,7 @@ iframe {
   width: 150px;
   border-radius: $radius-sm;
   height: 50px;
+  box-shadow: $shadow-btn;
 
   &:hover {
     background-color: darken($custom-btn-1, 10%);
@@ -272,6 +273,7 @@ iframe {
   width: 150px;
   border-radius: $radius-sm;
   height: 50px;
+  box-shadow: $shadow-btn;
 
   &:hover {
     background-color: darken($custom-btn-2, 10%);
