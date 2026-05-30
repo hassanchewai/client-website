@@ -380,17 +380,6 @@ iframe {
   padding: 1.2rem;
 }
 
-@media (max-width: 768px) {
-  .side-cover {
-    display: none;
-  }
-  .main-cover {
-    width: 280px;
-  }
-  .coverflow {
-    min-height: 300px;
-  }
-}
 .video-thumb {
   transition: transform 0.25s ease, filter 0.25s ease;
   filter: saturate(0.9) brightness(0.95);
@@ -453,6 +442,7 @@ iframe {
   border-radius: 16px;
 }
 
+/* All Media Queries */
 /* Mobile-only footer dividers */
 @media (max-width: 767px) {
   .myfooter h5 {
@@ -467,5 +457,23 @@ iframe {
     height: 2px;
     background: rgba(255, 255, 255, 0.3);
     margin: 8px auto 0 auto; /* centers the line */
+  }
+}
+@media (max-width: 768px) {
+  .side-cover {
+    display: none;
+  }
+  .main-cover {
+    width: 280px;
+  }
+  .coverflow {
+    min-height: 300px;
+  }
+}
+@media (max-width: 768px) {
+  .custom-media-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
   }
 }/*# sourceMappingURL=style.css.map */
