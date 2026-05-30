@@ -481,25 +481,3 @@ iframe {
   overflow: hidden;
   border-radius: 16px;
 }
-
-.media-overlay {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-
-  padding: 1rem;
-  color: white;
-
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
-}
-
-.media-overlay h2 {
-  font-size: 1.4rem;
-  margin-bottom: 0.25rem;
-}
-
-.media-overlay p {
-  font-size: 0.95rem;
-  margin-bottom: 0;
-}
