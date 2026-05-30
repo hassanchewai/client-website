@@ -512,10 +512,13 @@ iframe {
 }
 
 .tracklist li {
+    margin-bottom: 12px;
+}
+
+.track-row {
     display: flex;
     align-items: center;
-    font-size: 1.15rem; /* slightly bigger */
-    margin-bottom: 6px;
+    font-size: 1.15rem;
 }
 
 .track-num {
@@ -541,6 +544,13 @@ iframe {
 
 .track-time {
     margin-left: 10px;
-    background: transparent; /* hides the dotted line behind it */
     padding-left: 6px;
+    background: inherit;
+}
+
+.track-credits {
+    font-size: 0.8rem;
+    color: #888;
+    margin-left: 2rem; /* indents under the title */
+    margin-top: 2px;
 }
