@@ -554,3 +554,12 @@ iframe {
     margin-left: 2rem; /* indents under the title */
     margin-top: 2px;
 }
+
+//Dynamically changes font sizes on mobile screens, 500px width.
+@media screen and (max-width: 500px) {
+@for $i from 1 through 6 {
+   h#{$i} {
+    font-size: $size - 1rem * ($i - 1);
+    }
+  }
+}
