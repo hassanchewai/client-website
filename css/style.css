@@ -42,7 +42,7 @@ body::before {
   background-size: contain;
   background-repeat: no-repeat;
   background-position: top 200px right;
-  opacity: 0.03; /* fade strength */
+  opacity: 0.04; /* fade strength */
   filter: brightness(1.6) saturate(0.3); /* lighten + soften */
   pointer-events: none;
   z-index: -1;
@@ -442,6 +442,10 @@ iframe {
   border-radius: 16px;
 }
 
+.news-img {
+  width: 600px;
+}
+
 /* All Media Queries */
 /* Mobile-only footer dividers */
 @media (max-width: 767px) {
@@ -543,4 +547,10 @@ iframe {
 }
 .news-img {
   width: 600px;
+}
+
+@media screen and (max-width: 500px) {
+  p {
+    font-size: 14px;
+  }
 }/*# sourceMappingURL=style.css.map */

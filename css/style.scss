@@ -58,7 +58,7 @@ body::before {
   background-repeat: no-repeat;
   background-position: top 200px right; //positions in lower right corner
 
-  opacity: 0.03; /* fade strength */
+  opacity: 0.04; /* fade strength */
   filter: brightness(1.6) saturate(0.3); /* lighten + soften */
 
   pointer-events: none;
@@ -151,9 +151,9 @@ main {
 }
 
 .logo-img {
-    height: 60px;   
-    width: auto;    /* keeps aspect ratio */
-    object-fit: contain;
+  height: 60px;
+  width: auto; /* keeps aspect ratio */
+  object-fit: contain;
 }
 
 // Gallery component
@@ -470,6 +470,10 @@ iframe {
   border-radius: 16px;
 }
 
+.news-img {
+  width: 600px;
+}
+
 /* All Media Queries */
 
 /* Mobile-only footer dividers */
@@ -566,4 +570,10 @@ iframe {
 
 .news-img {
   width: 600px;
+}
+
+@media screen and (max-width: 500px) {
+  p {
+    font-size: 14px;
+  }
 }
