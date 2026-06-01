@@ -442,6 +442,10 @@ iframe {
   border-radius: 16px;
 }
 
+.news-img {
+  width: 600px;
+}
+
 /* All Media Queries */
 /* Mobile-only footer dividers */
 @media (max-width: 767px) {
@@ -543,4 +547,10 @@ iframe {
 }
 .news-img {
   width: 600px;
+}
+
+@media screen and (max-width: 500px) {
+  p {
+    font-size: 14px;
+  }
 }/*# sourceMappingURL=style.css.map */
