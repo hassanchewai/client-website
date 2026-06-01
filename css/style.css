@@ -107,6 +107,8 @@ main {
 .myfooter {
   background-color: #364879;
   color: white;
+  font-size: 0.6rem;
+  line-height: 2.5rem;
 }
 
 .myfooter .nav-item .nav-link {
