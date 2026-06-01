@@ -151,9 +151,9 @@ main {
 }
 
 .logo-img {
-  max-width: 180px; // or 200px if you want them bigger
-  height: auto; // prevents squishing
-  object-fit: contain;
+    height: 60px;   
+    width: auto;    /* keeps aspect ratio */
+    object-fit: contain;
 }
 
 // Gallery component
