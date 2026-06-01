@@ -512,54 +512,58 @@ iframe {
 }
 
 .tracklist li {
-    margin-bottom: 12px;
+  margin-bottom: 12px;
 }
 
 .track-row {
-    display: flex;
-    align-items: center;
-    font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  font-size: 1.15rem;
 }
 
 .track-num {
-    font-weight: 600;
-    margin-right: 0.5rem;
+  font-weight: 600;
+  margin-right: 0.5rem;
 }
 
 .track-title {
-    flex: 1;
-    position: relative;
-    padding-right: 10px;
+  flex: 1;
+  position: relative;
+  padding-right: 10px;
 }
 
 .track-title::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 4px;
-    border-bottom: 1px dotted #ccc;
-    z-index: -1;
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  border-bottom: 1px dotted #ccc;
+  z-index: -1;
 }
 
 .track-time {
-    margin-left: 10px;
-    padding-left: 6px;
-    background: inherit;
+  margin-left: 10px;
+  padding-left: 6px;
+  background: inherit;
 }
 
 .track-credits {
-    font-size: 0.8rem;
-    color: #888;
-    margin-left: 2rem; /* indents under the title */
-    margin-top: 2px;
+  font-size: 0.8rem;
+  color: #888;
+  margin-left: 2rem; /* indents under the title */
+  margin-top: 2px;
 }
 
 //Dynamically changes font sizes on mobile screens, 500px width.
 @media screen and (max-width: 500px) {
-@for $i from 1 through 6 {
-   h#{$i} {
-    font-size: $size - 1rem * ($i - 1);
+  @for $i from 1 through 6 {
+    h#{$i} {
+      font-size: $size - 1rem * ($i - 1);
     }
   }
+}
+
+.news-img {
+  width: 600px;
 }
