@@ -42,7 +42,7 @@ body::before {
   background-size: contain;
   background-repeat: no-repeat;
   background-position: top 200px right;
-  opacity: 0.03; /* fade strength */
+  opacity: 0.04; /* fade strength */
   filter: brightness(1.6) saturate(0.3); /* lighten + soften */
   pointer-events: none;
   z-index: -1;
