@@ -222,9 +222,9 @@ iframe {
 }
 
 .custom-btn1 {
-  background-color: #be3b00;
+  background-color: #ca4c11;
   color: white;
-  border-color: #be3b00;
+  border-color: #ca4c11;
   transition: all 0.3s ease;
   width: 200px;
   border-radius: 6px;
@@ -232,15 +232,15 @@ iframe {
   box-shadow: 2px 2px rgba(32, 0, 0, 0.337254902);
 }
 .custom-btn1:hover {
-  background-color: rgb(139, 43.1631578947, 0);
-  border-color: rgb(139, 43.1631578947, 0);
+  background-color: rgb(154.9589041096, 58.301369863, 13.0410958904);
+  border-color: rgb(154.9589041096, 58.301369863, 13.0410958904);
   color: white;
 }
 
 .custom-btn2 {
-  background-color: #445766;
+  background-color: #ffcc3f;
   color: white;
-  border-color: #445766;
+  border-color: #ffcc3f;
   transition: all 0.3s ease;
   width: 200px;
   border-radius: 6px;
@@ -248,8 +248,8 @@ iframe {
   box-shadow: 2px 2px rgba(32, 0, 0, 0.337254902);
 }
 .custom-btn2:hover {
-  background-color: rgb(47.6, 60.9, 71.4);
-  border-color: rgb(47.6, 60.9, 71.4);
+  background-color: rgb(255, 190.453125, 12);
+  border-color: rgb(255, 190.453125, 12);
   color: white;
 }
 
