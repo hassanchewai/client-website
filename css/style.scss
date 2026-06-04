@@ -267,6 +267,20 @@ iframe {
   }
 }
 
+a.custom-btn1 {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a.custom-btn2 {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .custom-btn2 {
   background-color: $custom-btn-2;
   color: white;
