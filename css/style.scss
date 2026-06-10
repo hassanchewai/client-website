@@ -229,6 +229,7 @@ p {
 
 .home-h1 {
   color: white;
+  text-shadow: 2px 2px #20000056;;
 }
 .home-p {
   color: white;
@@ -259,6 +260,8 @@ iframe {
   border-radius: $radius-sm;
   height: 50px;
   box-shadow: $shadow-btn;
+  text-shadow: 1px 1px 2px #200000e4;
+  
 
   &:hover {
     background-color: darken($custom-btn-1, 10%);
@@ -290,6 +293,7 @@ a.custom-btn2 {
   border-radius: $radius-sm;
   height: 50px;
   box-shadow: $shadow-btn;
+  text-shadow: 1px 1px 2px #200000e4;
 
   &:hover {
     background-color: darken($custom-btn-2, 10%);
