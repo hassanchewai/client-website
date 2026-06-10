@@ -499,6 +499,73 @@ a.custom-btn2 {
   height: 100%;
   padding: 1.25rem;
 }
+
+/* Archive and Newsletter*/
+
+.sidebar-card {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.sidebar-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.archive-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.archive-list li {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 0.75rem 0;
+}
+
+.archive-list li:last-child {
+  border-bottom: none;
+}
+
+.archive-list a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+}
+
+.archive-list a:hover {
+  color: #b1461d;
+}
+
+.newsletter-card {
+  background: #b1461d;
+  color: #fff;
+}
+
+.newsletter-card p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.newsletter-card input[type="email"] {
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.newsletter-card input[type="submit"],
+.newsletter-card button {
+  width: 100%;
+  border-radius: 999px;
+  padding: 0.8rem 1rem;
+  border: none;
+  font-weight: 600;
+}
+
 /* All Media Queries */
 
 /* Mobile-only footer dividers */
