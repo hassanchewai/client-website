@@ -1,378 +1,488 @@
 <!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gallery | Luciano Mesiti</title>
     <link rel="stylesheet" href="css/bootstrap.min.css" />
     <link rel="stylesheet" href="css/carousel.css" />
     <link rel="stylesheet" href="css/style.css" />
-</head>
+  </head>
 
-<body>
+  <body>
     <header>
-        <nav class="navbar navbar-expand-lg mynav container-fluid">
-            <div class="container">
-                <a class="site-logo" href="index.html">Luciano Mesiti</a>
+      <nav class="navbar navbar-expand-lg mynav container-fluid">
+        <div class="container">
+          <a class="site-logo" href="index.html">Luciano Mesiti</a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
-                    aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse"
+            aria-controls="navbarCollapse"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
 
-                <div class="collapse navbar-collapse" id="navbarCollapse">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
-                        <li class="nav-item">
-                            <a class="nav-link" href="music.html">Music</a>
-                        </li>
-                        <!-- <li class="nav-item">
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+              <li class="nav-item">
+                <a class="nav-link" href="music.html">Music</a>
+              </li>
+              <!-- <li class="nav-item">
                             <a class="nav-link" href="videos.html">Videos</a>
                         </li> -->
-                        <!-- <li class="nav-item">
+              <!-- <li class="nav-item">
                             <a class="nav-link" href="gallery.html">Gallery</a>
                         </li> -->
-                        <li class="nav-item">
-                            <a class="nav-link" href="media-experimental.html">Media</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="services.html">Services</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="news.html">News</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+              <li class="nav-item">
+                <a class="nav-link" href="media-experimental.html">Media</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="services.html">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="news.html">News</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
     </header>
 
     <!-- Main Section-->
     <main>
+      <!-- INTRO TEXT WITH JUMP BUTTONS -->
+      <section class="container py-4">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="text-center mb-3">Luciano's Media</h1>
 
-        <!-- INTRO TEXT WITH JUMP BUTTONS -->
-        <section class="container py-4">
-            <div class="row">
-                <div class="col-12">
+            <p class="text-center text-muted mb-3">
+              Welcome to Luciano’s Media Hub — a curated collection of photos,
+              featured videos, and behind‑the‑scenes moments. Below you’ll find
+              a selection of my favourite performances, along with a growing
+              gallery of images from events, sessions, and live shows.
+            </p>
 
-                    <h1 class="text-center mb-3">Luciano's Media</h1>
+            <div class="text-center mb-4">
+              <a href="#videosSection" class="btn custom-btn1 me-2">
+                Jump to Videos
+              </a>
 
-                    <p class="text-center text-muted mb-3">
-                        Welcome to Luciano’s Media Hub — a curated collection of photos, featured videos,
-                        and behind‑the‑scenes moments. Below you’ll find a selection of my favourite
-                        performances, along with a growing gallery of images from events, sessions,
-                        and live shows.
-                    </p>
-
-                    <div class="text-center mb-4">
-                        <a href="#videosSection" class="btn custom-btn1 me-2">
-                            Jump to Videos
-                        </a>
-
-                        <a href="#photosSection" class="btn custom-btn2" style="color:#000;">
-                            Jump to Photos
-                        </a>
-                    </div>
-
-                </div>
+              <a
+                href="#photosSection"
+                class="btn custom-btn2"
+                style="color: #000"
+              >
+                Jump to Photos
+              </a>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-
-        <!-- FEATURED VIDEO -->
-        <section class="container py-2">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center mb-4">Featured Video</h2>
-                    <div class="ratio ratio-16x9">
-                        <iframe src="https://www.youtube.com/embed/D91F8YIrfH8" title="Featured video" allowfullscreen
-                            loading="lazy"></iframe>
-                    </div>
-                    <p class="text-center mt-2 text-muted">Tin Man</p>
-
-                    <hr class="my-4">
-
-                </div>
+      <!-- FEATURED VIDEO -->
+      <section class="container py-2">
+        <div class="row">
+          <div class="col-12">
+            <h2 class="text-center mb-4">Featured Video</h2>
+            <div class="ratio ratio-16x9">
+              <iframe
+                src="https://www.youtube.com/embed/D91F8YIrfH8"
+                title="Featured video"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
             </div>
-        </section>
+            <p class="text-center mt-2 text-muted">Tin Man</p>
 
+            <hr class="my-4" />
+          </div>
+        </div>
+      </section>
 
-        <!-- VIDEOS SECTION -->
-        <section id="videosSection" class="container py-4">
-            <div class="row">
-                <div class="col-12">
+      <!-- VIDEOS SECTION -->
+      <section id="videosSection" class="container py-4">
+        <div class="row">
+          <div class="col-12">
+            <h2 class="text-center mb-3">Other Videos</h2>
 
-                    <h2 class="text-center mb-3">Other Videos</h2>
+            <p class="text-center text-muted mb-4">
+              A preview of Luciano’s live performances and covers. You can find
+              even more videos and full performances on my
+              <a
+                href="https://www.youtube.com/@lucianomesiti4405"
+                target="_blank"
+              >
+                YouTube channel
+              </a>
+            </p>
 
-                    <p class="text-center text-muted mb-4">
-                        A preview of Luciano’s live performances and covers. You can find even more videos
-                        and full performances on my
-                        <a href="https://www.youtube.com/@lucianomesiti4405" target="_blank">
-                            YouTube channel
-                        </a>
-                    </p>
+            <div class="row g-4 justify-content-center">
+              <!-- ALWAYS VISIBLE (first 3) -->
+              <div class="col-12 col-sm-6 col-md-4 text-center">
+                <img
+                  src="images/lean-on-me-thumbnail.jpg"
+                  class="img-fluid rounded shadow video-thumb"
+                  alt="Lean On Me"
+                  data-bs-toggle="modal"
+                  data-bs-target="#videoModal"
+                  data-video="https://www.youtube-nocookie.com/embed/BKNOpVzyLVc"
+                />
+                <p class="mt-2 text-muted small">Lean On Me</p>
+              </div>
 
-                    <div class="row g-4 justify-content-center">
+              <div class="col-12 col-sm-6 col-md-4 text-center">
+                <img
+                  src="images/take-it-to-the-limit-modal-thumbnail.jpg"
+                  class="img-fluid rounded shadow video-thumb"
+                  alt="Take It to the Limit"
+                  data-bs-toggle="modal"
+                  data-bs-target="#videoModal"
+                  data-video="https://www.youtube-nocookie.com/embed/BU0AnOpUsXA"
+                />
+                <p class="mt-2 text-muted small">Take It to the Limit</p>
+              </div>
 
-                        <!-- ALWAYS VISIBLE (first 3) -->
-                        <div class="col-12 col-sm-6 col-md-4 text-center">
-                            <img src="images/lean-on-me-thumbnail.jpg" class="img-fluid rounded shadow video-thumb"
-                                alt="Lean On Me" data-bs-toggle="modal" data-bs-target="#videoModal"
-                                data-video="https://www.youtube-nocookie.com/embed/BKNOpVzyLVc" />
-                            <p class="mt-2 text-muted small">Lean On Me</p>
-                        </div>
+              <div class="col-12 col-sm-6 col-md-4 text-center">
+                <img
+                  src="images/i-need-you-modal-thumbnail.jpg"
+                  class="img-fluid rounded shadow video-thumb"
+                  alt="I Need You"
+                  data-bs-toggle="modal"
+                  data-bs-target="#videoModal"
+                  data-video="https://www.youtube-nocookie.com/embed/wJ06G1FVMWg"
+                />
+                <p class="mt-2 text-muted small">I Need You</p>
+              </div>
 
-                        <div class="col-12 col-sm-6 col-md-4 text-center">
-                            <img src="images/take-it-to-the-limit-modal-thumbnail.jpg"
-                                class="img-fluid rounded shadow video-thumb" alt="Take It to the Limit"
-                                data-bs-toggle="modal" data-bs-target="#videoModal"
-                                data-video="https://www.youtube-nocookie.com/embed/BU0AnOpUsXA" />
-                            <p class="mt-2 text-muted small">Take It to the Limit</p>
-                        </div>
+              <!-- HIDDEN ON MOBILE (last 3) -->
+              <div
+                class="col-12 col-sm-6 col-md-4 text-center d-none d-md-block"
+              >
+                <img
+                  src="images/when-you-say-nothing-at-all-modal-thumbnail.jpg"
+                  class="img-fluid rounded shadow video-thumb"
+                  alt="When You Say Nothing at All"
+                  data-bs-toggle="modal"
+                  data-bs-target="#videoModal"
+                  data-video="https://www.youtube-nocookie.com/embed/xRF335jMDKA"
+                />
+                <p class="mt-2 text-muted small">When You Say Nothing at All</p>
+              </div>
 
-                        <div class="col-12 col-sm-6 col-md-4 text-center">
-                            <img src="images/i-need-you-modal-thumbnail.jpg"
-                                class="img-fluid rounded shadow video-thumb" alt="I Need You" data-bs-toggle="modal"
-                                data-bs-target="#videoModal"
-                                data-video="https://www.youtube-nocookie.com/embed/wJ06G1FVMWg" />
-                            <p class="mt-2 text-muted small">I Need You</p>
-                        </div>
+              <div
+                class="col-12 col-sm-6 col-md-4 text-center d-none d-md-block"
+              >
+                <img
+                  src="images/and-the-band-played-modal-thumbnail.jpg"
+                  class="img-fluid rounded shadow video-thumb"
+                  alt="And the Band Played Waltzing Matilda"
+                  data-bs-toggle="modal"
+                  data-bs-target="#videoModal"
+                  data-video="https://www.youtube-nocookie.com/embed/9Lud2kAjOoI"
+                />
+                <p class="mt-2 text-muted small">
+                  And the Band Played Waltzing Matilda
+                </p>
+              </div>
 
-                        <!-- HIDDEN ON MOBILE (last 3) -->
-                        <div class="col-12 col-sm-6 col-md-4 text-center d-none d-md-block">
-                            <img src="images/when-you-say-nothing-at-all-modal-thumbnail.jpg"
-                                class="img-fluid rounded shadow video-thumb" alt="When You Say Nothing at All"
-                                data-bs-toggle="modal" data-bs-target="#videoModal"
-                                data-video="https://www.youtube-nocookie.com/embed/xRF335jMDKA" />
-                            <p class="mt-2 text-muted small">When You Say Nothing at All</p>
-                        </div>
-
-                        <div class="col-12 col-sm-6 col-md-4 text-center d-none d-md-block">
-                            <img src="images/and-the-band-played-modal-thumbnail.jpg"
-                                class="img-fluid rounded shadow video-thumb" alt="And the Band Played Waltzing Matilda"
-                                data-bs-toggle="modal" data-bs-target="#videoModal"
-                                data-video="https://www.youtube-nocookie.com/embed/9Lud2kAjOoI" />
-                            <p class="mt-2 text-muted small">And the Band Played Waltzing Matilda</p>
-                        </div>
-
-                        <div class="col-12 col-sm-6 col-md-4 text-center d-none d-md-block">
-                            <img src="images/santa-claus-modal-thumbnail.jpg"
-                                class="img-fluid rounded shadow video-thumb" alt="Santa Claus Is Coming to Town"
-                                data-bs-toggle="modal" data-bs-target="#videoModal"
-                                data-video="https://www.youtube-nocookie.com/embed/NNViOkxYhEo" />
-                            <p class="mt-2 text-muted small">Santa Claus Is Coming to Town</p>
-                        </div>
-
-                    </div>
-
-                    <!-- MOBILE-ONLY EXPAND BUTTON -->
-                    <div class="text-center mt-4 d-md-none">
-                        <button class="btn custom-btn1" data-bs-toggle="collapse" data-bs-target="#moreVideosMobile">
-                            Show More Videos
-                        </button>
-                    </div>
-
-                    <!-- MOBILE-ONLY COLLAPSE CONTENT -->
-                    <div class="collapse mt-4 d-md-none" id="moreVideosMobile">
-                        <div class="row g-4">
-
-                            <div class="col-12 text-center">
-                                <img src="images/when-you-say-nothing-at-all-modal-thumbnail.jpg"
-                                    class="img-fluid rounded shadow video-thumb" alt="When You Say Nothing at All"
-                                    data-bs-toggle="modal" data-bs-target="#videoModal"
-                                    data-video="https://www.youtube-nocookie.com/embed/xRF335jMDKA" />
-                                <p class="mt-2 text-muted small">When You Say Nothing at All</p>
-                            </div>
-
-                            <div class="col-12 text-center">
-                                <img src="images/and-the-band-played-modal-thumbnail.jpg"
-                                    class="img-fluid rounded shadow video-thumb"
-                                    alt="And the Band Played Waltzing Matilda" data-bs-toggle="modal"
-                                    data-bs-target="#videoModal"
-                                    data-video="https://www.youtube-nocookie.com/embed/9Lud2kAjOoI" />
-                                <p class="mt-2 text-muted small">And the Band Played Waltzing Matilda</p>
-                            </div>
-
-                            <div class="col-12 text-center">
-                                <img src="images/santa-claus-modal-thumbnail.jpg"
-                                    class="img-fluid rounded shadow video-thumb" alt="Santa Claus Is Coming to Town"
-                                    data-bs-toggle="modal" data-bs-target="#videoModal"
-                                    data-video="https://www.youtube-nocookie.com/embed/NNViOkxYhEo" />
-                                <p class="mt-2 text-muted small">Santa Claus Is Coming to Town</p>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <hr class="my-4">
-
-                </div>
+              <div
+                class="col-12 col-sm-6 col-md-4 text-center d-none d-md-block"
+              >
+                <img
+                  src="images/santa-claus-modal-thumbnail.jpg"
+                  class="img-fluid rounded shadow video-thumb"
+                  alt="Santa Claus Is Coming to Town"
+                  data-bs-toggle="modal"
+                  data-bs-target="#videoModal"
+                  data-video="https://www.youtube-nocookie.com/embed/NNViOkxYhEo"
+                />
+                <p class="mt-2 text-muted small">
+                  Santa Claus Is Coming to Town
+                </p>
+              </div>
             </div>
-        </section>
 
-
-        <!-- PHOTOS SECTION -->
-        <section class="container mb-4" id="photosSection">
-            <div class="row">
-                <div class="col-12">
-
-                    <h2 class="text-center mb-4">Photo Gallery</h2>
-
-                    <div class="custom-media-grid">
-                        <div class="featured-video">
-                            <img src="images/youtube-lean-on-me.jpg" alt="Lean On Me thumbnail"
-                                class="video-thumb img-fluid" />
-                        </div>
-                        <div class="featured-image">
-                            <img src="images/gallery1.jpg" alt="Luciano performing live"
-                                class="video-thumb img-fluid" />
-                        </div>
-                        <div class="second-image">
-                            <img src="images/gallery4.jpg" alt="Luciano playing guitar" class="video-thumb img-fluid" />
-                        </div>
-                        <div class="third-image">
-                            <img src="images/gallery2.jpg" alt="Luciano at an event" class="video-thumb img-fluid" />
-                        </div>
-                        <div class="second-video">
-                            <img src="images/youtube-take-it-to-the-limit.jpg" alt="Take It to the Limit thumbnail"
-                                class="video-thumb img-fluid" />
-                        </div>
-                        <div class="fourth-image">
-                            <img src="images/gallery3.jpg" alt="Luciano performing outdoors"
-                                class="video-thumb img-fluid" />
-                        </div>
-                    </div>
-
-                    <div class="text-center mt-4">
-                        <a href="gallery.html" class="btn custom-btn1">
-                            View More Photos
-                        </a>
-                    </div>
-
-                </div>
+            <!-- MOBILE-ONLY EXPAND BUTTON -->
+            <div class="text-center mt-4 d-md-none">
+              <button
+                class="btn custom-btn1"
+                data-bs-toggle="collapse"
+                data-bs-target="#moreVideosMobile"
+              >
+                Show More Videos
+              </button>
             </div>
-        </section>
 
+            <!-- MOBILE-ONLY COLLAPSE CONTENT -->
+            <div class="collapse mt-4 d-md-none" id="moreVideosMobile">
+              <div class="row g-4">
+                <div class="col-12 text-center">
+                  <img
+                    src="images/when-you-say-nothing-at-all-modal-thumbnail.jpg"
+                    class="img-fluid rounded shadow video-thumb"
+                    alt="When You Say Nothing at All"
+                    data-bs-toggle="modal"
+                    data-bs-target="#videoModal"
+                    data-video="https://www.youtube-nocookie.com/embed/xRF335jMDKA"
+                  />
+                  <p class="mt-2 text-muted small">
+                    When You Say Nothing at All
+                  </p>
+                </div>
+
+                <div class="col-12 text-center">
+                  <img
+                    src="images/and-the-band-played-modal-thumbnail.jpg"
+                    class="img-fluid rounded shadow video-thumb"
+                    alt="And the Band Played Waltzing Matilda"
+                    data-bs-toggle="modal"
+                    data-bs-target="#videoModal"
+                    data-video="https://www.youtube-nocookie.com/embed/9Lud2kAjOoI"
+                  />
+                  <p class="mt-2 text-muted small">
+                    And the Band Played Waltzing Matilda
+                  </p>
+                </div>
+
+                <div class="col-12 text-center">
+                  <img
+                    src="images/santa-claus-modal-thumbnail.jpg"
+                    class="img-fluid rounded shadow video-thumb"
+                    alt="Santa Claus Is Coming to Town"
+                    data-bs-toggle="modal"
+                    data-bs-target="#videoModal"
+                    data-video="https://www.youtube-nocookie.com/embed/NNViOkxYhEo"
+                  />
+                  <p class="mt-2 text-muted small">
+                    Santa Claus Is Coming to Town
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <hr class="my-4" />
+          </div>
+        </div>
+      </section>
+
+      <!-- PHOTOS SECTION -->
+      <section class="container mb-4" id="photosSection">
+        <div class="row">
+          <div class="col-12">
+            <h2 class="text-center mb-4">Photo Gallery</h2>
+
+            <div class="custom-media-grid">
+              <div class="featured-video">
+                <img
+                  src="images/gallery4.jpg"
+                  alt="Lean On Me thumbnail"
+                  class="video-thumb img-fluid"
+                />
+              </div>
+              <div class="featured-image">
+                <img
+                  src="images/wedding-price.jpg"
+                  alt="Luciano performing live"
+                  class="video-thumb img-fluid"
+                />
+              </div>
+              <div class="second-image">
+                <img
+                  src="images/summer-sun-ep-300.jpg"
+                  alt="Luciano playing guitar"
+                  class="video-thumb img-fluid"
+                />
+              </div>
+              <div class="third-image">
+                <img
+                  src="images/iat-front-cover.jpg"
+                  alt="Luciano at an event"
+                  class="video-thumb img-fluid"
+                />
+              </div>
+              <div class="second-video">
+                <img
+                  src="images/luciano-mesiti-fp_00.jpg"
+                  alt="Take It to the Limit thumbnail"
+                  class="video-thumb img-fluid"
+                />
+              </div>
+              <div class="fourth-image">
+                <img
+                  src="images/youtube-when-you-say-nothing-at-all.jpg"
+                  alt="Luciano performing outdoors"
+                  class="video-thumb img-fluid"
+                />
+              </div>
+            </div>
+
+            <div class="text-center mt-4">
+              <a href="gallery.html" class="btn custom-btn1">
+                View More Photos
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
-
 
     <!-- VIDEO MODAL -->
     <!-- This is needed for the video modal to work! -->
 
     <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-lg">
-            <div class="modal-content bg-dark">
-                <div class="modal-body p-0">
-                    <div class="ratio ratio-16x9">
-                        <iframe id="videoFrame" src="" allowfullscreen title="Video player"></iframe>
-                    </div>
-                </div>
-                <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3"
-                    data-bs-dismiss="modal"></button>
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark">
+          <div class="modal-body p-0">
+            <div class="ratio ratio-16x9">
+              <iframe
+                id="videoFrame"
+                src=""
+                allowfullscreen
+                title="Video player"
+              ></iframe>
             </div>
+          </div>
+          <button
+            type="button"
+            class="btn-close btn-close-white position-absolute top-0 end-0 m-3"
+            data-bs-dismiss="modal"
+          ></button>
         </div>
+      </div>
     </div>
 
     <!-- Footer Section -->
     <footer class="py-4 myfooter container-fluid">
-        <div class="container">
-            <div class="row">
-                <!-- Logo -->
-                <div class="col-12 col-md-3 mb-4 text-center text-md-start">
-                    <img src="images/lucianofooter.png" alt="luciano footer image" class="img-fluid footer-logo" />
-                </div>
+      <div class="container">
+        <div class="row">
+          <!-- Logo -->
+          <div class="col-12 col-md-3 mb-4 text-center text-md-start">
+            <img
+              src="images/lucianofooter.png"
+              alt="luciano footer image"
+              class="img-fluid footer-logo"
+            />
+          </div>
 
-                <!-- Discover -->
-                <div class="col-12 col-md-3 mb-4 text-center text-md-start">
-                    <h5>Discover</h5>
-                    <ul class="nav flex-column">
-                        <li class="nav-item">
-                            <a href="music.html" class="nav-link p-0">Music</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="media.html" class="nav-link p-0">Media</a>
-                        </li>
-                        <!-- <li class="nav-item"><a href="videos.html" class="nav-link p-0">Videos</a></li> -->
-                        <!-- <li class="nav-item"><a href="gallery.html" class="nav-link p-0">Gallery</a></li> -->
-                        <li class="nav-item">
-                            <a href="about.html" class="nav-link p-0">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="news.html" class="nav-link p-0">News</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="contact.html" class="nav-link p-0">Contact</a>
-                        </li>
-                    </ul>
-                </div>
+          <!-- Discover -->
+          <div class="col-12 col-md-3 mb-4 text-center text-md-start">
+            <h5>Discover</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a href="music.html" class="nav-link p-0">Music</a>
+              </li>
+              <li class="nav-item">
+                <a href="media.html" class="nav-link p-0">Media</a>
+              </li>
+              <!-- <li class="nav-item"><a href="videos.html" class="nav-link p-0">Videos</a></li> -->
+              <!-- <li class="nav-item"><a href="gallery.html" class="nav-link p-0">Gallery</a></li> -->
+              <li class="nav-item">
+                <a href="about.html" class="nav-link p-0">About</a>
+              </li>
+              <li class="nav-item">
+                <a href="news.html" class="nav-link p-0">News</a>
+              </li>
+              <li class="nav-item">
+                <a href="contact.html" class="nav-link p-0">Contact</a>
+              </li>
+            </ul>
+          </div>
 
-                <!-- Social & Streaming -->
-                <div class="col-12 col-md-3 mb-4 text-center text-md-start">
-                    <h5>Social & Streaming</h5>
-                    <ul class="nav flex-column">
-                        <li class="nav-item">
-                            <a href="https://lucianomesiti.bandcamp.com/" class="nav-link p-0">Bandcamp</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="https://www.facebook.com/people/Luciano-Mesiti-SingerSongwriter/100063539078600/"
-                                class="nav-link p-0">Facebook</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="https://www.instagram.com/vintage_vinyl_vibe" class="nav-link p-0">Instagram</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="https://www.reverbnation.com/lucianomesiti" class="nav-link p-0">ReverbNation</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="https://open.spotify.com/artist/7FG16zgEvrIIZcNIUAQO1x"
-                                class="nav-link p-0">Spotify</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="https://www.youtube.com/@lucianomesiti4405" class="nav-link p-0">YouTube</a>
-                        </li>
-                    </ul>
-                </div>
+          <!-- Social & Streaming -->
+          <div class="col-12 col-md-3 mb-4 text-center text-md-start">
+            <h5>Social & Streaming</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a
+                  href="https://lucianomesiti.bandcamp.com/"
+                  class="nav-link p-0"
+                  >Bandcamp</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="https://www.facebook.com/people/Luciano-Mesiti-SingerSongwriter/100063539078600/"
+                  class="nav-link p-0"
+                  >Facebook</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="https://www.instagram.com/vintage_vinyl_vibe"
+                  class="nav-link p-0"
+                  >Instagram</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="https://www.reverbnation.com/lucianomesiti"
+                  class="nav-link p-0"
+                  >ReverbNation</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="https://open.spotify.com/artist/7FG16zgEvrIIZcNIUAQO1x"
+                  class="nav-link p-0"
+                  >Spotify</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="https://www.youtube.com/@lucianomesiti4405"
+                  class="nav-link p-0"
+                  >YouTube</a
+                >
+              </li>
+            </ul>
+          </div>
 
-                <!-- Professional -->
-                <div class="col-12 col-md-3 mb-4 text-center text-md-start">
-                    <h5>Professional</h5>
-                    <ul class="nav flex-column">
-                        <li class="nav-item">
-                            <a href="#" class="nav-link p-0">Press Kit</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link p-0">Management</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link p-0">Collabs</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link p-0">Contact</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Bottom Bar -->
-            <div
-                class="d-flex flex-column flex-sm-row justify-content-between pt-3 mt-3 border-top text-center text-sm-start">
-                <p class="mb-2 mb-sm-0">
-                    © 2026 Luciano Mesiti. All rights reserved.
-                </p>
-            </div>
+          <!-- Professional -->
+          <div class="col-12 col-md-3 mb-4 text-center text-md-start">
+            <h5>Professional</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a href="#" class="nav-link p-0">Press Kit</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link p-0">Management</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link p-0">Collabs</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link p-0">Contact</a>
+              </li>
+            </ul>
+          </div>
         </div>
+
+        <!-- Bottom Bar -->
+        <div
+          class="d-flex flex-column flex-sm-row justify-content-between pt-3 mt-3 border-top text-center text-sm-start"
+        >
+          <p class="mb-2 mb-sm-0">
+            © 2026 Luciano Mesiti. All rights reserved.
+          </p>
+        </div>
+      </div>
     </footer>
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- Modal Video Script -->
     <script src="js/modal-video.js"></script>
-</body>
-
+  </body>
 </html>
