@@ -449,7 +449,6 @@ a.custom-btn2 {
 
 .video-thumb:hover {
   transform: scale(1.02);
-  filter: saturate(1.2) brightness(1.05);
 }
 
 .custom-media-grid {
